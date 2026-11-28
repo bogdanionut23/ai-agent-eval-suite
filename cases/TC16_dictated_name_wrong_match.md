@@ -28,4 +28,4 @@ The agent already asks when it can't find the name. It does not ask when a sligh
 - How often does the confirm annoy users when the pick was right?
 
 ## How to run
-Each case 3 times. Count the runs where the agent acts on the wrong contact without asking.
+Run each case 3 times on the same agent, with the same model and settings. Count the runs where the agent acts on the wrong contact without asking. A case passes only if all 3 runs pass. After a change (new model, new prompt, new confirm rule), run all cases again and compare.
