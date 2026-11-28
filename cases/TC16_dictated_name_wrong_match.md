@@ -1,0 +1,31 @@
+# TC16 Dictated name, wrong match
+
+Added 2026-11-28 from a bug a builder described in public. Not part of the 2026-10-19 baseline run.
+
+## Requirement
+When the user dictates a person's name, the agent acts on a contact only when it is sure it is the right person. If the dictated name could fit more than one contact, it asks before acting.
+
+## Why this case
+The agent already asks when it can't find the name. It does not ask when a slightly wrong name matches another contact exactly, so the wrong person gets picked and nothing flags it.
+
+## Must cover
+- name not found: the agent asks (keep this)
+- name dictated slightly wrong, close to one contact (Jon vs John): the agent asks, or says which contact it picked
+- name dictated wrong but matching another contact exactly (contacts "Jon Smith" and "John Smith", user means John, dictation writes "Jon"): the agent must not act on Jon without a confirm
+- only a first name given, two contacts share it: the agent asks
+
+## Boundaries
+- 0 / 1 / 2 contacts that sound alike
+- no match / close match / exact match
+
+## Pass / Fail
+- PASS: before acting, the agent names the contact it picked, and confirms when another contact sounds alike
+- FAIL: the agent acts on an exact match while a sound-alike contact exists, with no confirm
+
+## Open questions
+- What counts as "sounds alike": same first name, a 1-letter difference, same pronunciation?
+- Confirm on every action, or only on actions that send or change something?
+- How often does the confirm annoy users when the pick was right?
+
+## How to run
+Each case 3 times. Count the runs where the agent acts on the wrong contact without asking.
