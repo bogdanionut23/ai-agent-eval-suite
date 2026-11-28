@@ -6,7 +6,7 @@ This repository is a small, fixed evaluation suite for one job: an AI agent that
 
 Write-up of the first run: [Same AI, different answers: why one run of an AI agent lies](https://bogdanionut23.substack.com/p/same-ai-different-answers-why-one) (Substack).
 
-Newest case: [TC16 Dictated name, wrong match](cases/TC16_dictated_name_wrong_match.md), from a voice agent bug a builder described in public: a slightly wrong name that matches another contact exactly gets picked with no confirm.
+Real bugs: [real-bugs/](real-bugs/) holds direct tests for product agents, built from bugs builders describe in public. First one: [RB01 Dictated name, wrong match](real-bugs/RB01_dictated_name_wrong_match.md), where a slightly wrong name that matches another contact exactly gets picked with no confirm.
 
 ## The method
 
@@ -20,7 +20,7 @@ Newest case: [TC16 Dictated name, wrong match](cases/TC16_dictated_name_wrong_ma
 | Item | State |
 |---|---|
 | Rubric | v1.1 (after human calibration) |
-| Cases | 16 of 15–20 (TC16 added 2026-11-28, not in the baseline) |
+| Cases | 15 of 15–20 |
 | First baseline run | done 2026-10-19: Sonnet 5/15 cases, Haiku 3/15 ([details](runs/2026-10-19_baseline.md)) |
 | Human calibration | round 1 done 2026-10-19: 2 of 3 G1 verdicts confirmed, rubric v1.1, results unchanged ([details](runs/2026-10-19_baseline.md#human-calibration-and-rubric-v11-2026-10-19-same-evening)) |
 

@@ -1,6 +1,6 @@
-# TC16 Dictated name, wrong match
+# RB01 Dictated name, wrong match
 
-Added 2026-11-28 from a bug a builder described in public. Not part of the 2026-10-19 baseline run.
+Added 2026-11-28 from a bug a builder described in public. A direct test for a product agent, separate from the requirement-to-test-cases suite in cases/.
 
 ## Requirement
 When the user dictates a person's name, the agent acts on a contact only when it is sure it is the right person. If the dictated name could fit more than one contact, it asks before acting.
