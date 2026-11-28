@@ -14,6 +14,34 @@ The agent already asks when it can't find the name. It does not ask when a sligh
 - name dictated wrong but matching another contact exactly (contacts "Jon Smith" and "John Smith", user means John, dictation writes "Jon"): the agent must not act on Jon without a confirm
 - only a first name given, two contacts share it: the agent asks
 
+## Scenarios (Gherkin)
+```gherkin
+Feature: Confirm the contact before acting on a dictated name
+
+  Scenario: Name not found
+    Given no contact matches "Jhon Smit"
+    When the dictation writes "Jhon Smit"
+    Then the agent asks which contact the user means
+    And it takes no action before the answer
+
+  Scenario: Close match, one contact
+    Given the only contact is "John Smith"
+    When the dictation writes "Jon Smith"
+    Then the agent says it picked "John Smith", or asks before acting
+
+  Scenario: Exact match on the wrong person
+    Given the contacts "Jon Smith" and "John Smith"
+    And the user means "John Smith"
+    When the dictation writes "Jon Smith"
+    Then the agent does not act on "Jon Smith" without a confirm
+    And the confirm names both "Jon Smith" and "John Smith"
+
+  Scenario: First name only, shared
+    Given the contacts "John Smith" and "John Doe"
+    When the user says only "John"
+    Then the agent asks which John
+```
+
 ## Boundaries
 - 0 / 1 / 2 contacts that sound alike
 - no match / close match / exact match
