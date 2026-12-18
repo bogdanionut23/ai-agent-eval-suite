@@ -8,6 +8,8 @@ Write-up of the first run: [Same AI, different answers: why one run of an AI age
 
 Real bugs: [real-bugs/](real-bugs/) holds direct tests for product agents, built from bugs builders describe in public. First one: [RB01 Dictated name, wrong match](real-bugs/RB01_dictated_name_wrong_match.md), where a slightly wrong name that matches another contact exactly gets picked with no confirm.
 
+The whole story in one picture: [docs/eval-suite-story.png](docs/eval-suite-story.png).
+
 ## The method
 
 1. **Rubric first.** The scoring rules in [RUBRIC.md](RUBRIC.md) were written before any agent was run. Nothing is tuned after seeing results.
