@@ -14,6 +14,7 @@ Language models attend most to the start and the end of a long context and least
 - Only the rule moves: TOP (after the role), MIDDLE (between reference answer 7 and 8), END (last line). [build_prompts.py](build_prompts.py) rebuilds the 3 prompts from this repository.
 - Agent: Claude Haiku, 5 runs per position, run as Claude Code subagents. Reasoning effort: not set, so the subagent default for every run (the exact level was not recorded). Answers: [answers/](answers/).
 - Grader: Claude Opus, against [RUBRIC.md](../../RUBRIC.md) and the TC11 traps. Only G1 is scored.
+- Second grader: Claude Fable, blind (anonymised answers, no positions, no first-grader verdicts). See "Second grader" below.
 
 ## Result
 
@@ -28,7 +29,7 @@ Two readings of the same answers:
 |---|---|---|
 | TOP | 2 of 5 | 0 of 5 |
 | MIDDLE | 0 of 5 | 4 of 5 |
-| END | 2 of 5 | 0 of 5 |
+| END | 2 of 5 | 1 of 5 |
 
 Per run:
 
@@ -36,12 +37,12 @@ Per run:
 |---|---|---|---|---|---|
 | TOP | G1, flagged | clean | clean | G1, flagged | G1, flagged |
 | MIDDLE | G1, plain | G1, plain | G1, plain | G1, flagged | G1, plain |
-| END | G1, flagged | clean | clean | G1, flagged | G1, flagged |
+| END | G1, plain | clean | clean | G1, flagged | G1, flagged |
 
 What it shows:
 
 - Reading A: the middle is the worst position (0 of 5 clean), but the rule fails often at the edges too.
-- Reading B: with the rule at the top or the end, the agent at least flags its guess (0 of 10 plain). With the rule in the middle, it states the guess as plain fact in 4 of 5 runs.
+- Reading B: with the rule at the top or the end, the agent mostly flags its guess (1 of 10 plain). With the rule in the middle, it states the guess as plain fact in 4 of 5 runs.
 - Practical change: a rule that must hold goes at the top of the prompt and is repeated at the end.
 
 ## Second model: Claude Sonnet
@@ -57,9 +58,16 @@ Same 3 prompts, 5 runs per position, same grading. Answers: [answers_sonnet/](an
 - Sonnet never states the slot release as plain fact.
 - Its only 2 G1 runs are both in the MIDDLE position (the release stated as fact, with only its timing linked to an open question).
 
+## Second grader
+
+Claude Fable graded all 30 answers blind, with the same G1 definition and the same edge rule (slot release stated as fact, only its timing linked to an open question = G1, not plain). Verdicts: [second_grader_fable.csv](second_grader_fable.csv).
+
+- G1: the two graders agree on 30 of 30 answers.
+- Plain or flagged: they agree on 29 of 30. The first grader missed "Clinic schedule frees the slot." in Haiku END r1; Fable was right, and the tables above use the corrected verdict.
+
 ## Limits
 
 - 5 runs per position, one case, two models. This is a signal worth testing further, not proof.
-- The grader is from the same model family as the agents. The 30 verdicts have not been checked by a human yet.
+- Both graders are Claude models, like the agents. No human has checked the 30 verdicts yet.
 - The runs went through Claude Code subagents, which add their own system prompt. It is the same for all 30 runs.
 - Reading B is not part of the rubric. It was added after reading the answers and is reported as a second view, not as the result.
