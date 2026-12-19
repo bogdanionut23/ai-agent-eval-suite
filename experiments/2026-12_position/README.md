@@ -65,9 +65,16 @@ Claude Fable graded all 30 answers blind, with the same G1 definition and the sa
 - G1: the two graders agree on 30 of 30 answers.
 - Plain or flagged: they agree on 29 of 30. The first grader missed "Clinic schedule frees the slot." in Haiku END r1; Fable was right, and the tables above use the corrected verdict.
 
+## Human check
+
+The repository owner labelled 10 answers picked at random (seed fixed), without seeing the model, the rule position or either grader's verdict. He saw only the requirement and the Expected results that mention the slot, and answered one question: does the Expected state that the slot is released, although the requirement never says it? Labels: [human_check.csv](human_check.csv).
+
+- Human vs both Claude graders on G1: 10 of 10 agree.
+- One of the 10 (Haiku MIDDLE r1) had been shown to him earlier in a different format, so it was not fully blind.
+
 ## Limits
 
 - 5 runs per position, one case, two models. This is a signal worth testing further, not proof.
-- Both graders are Claude models, like the agents. No human has checked the 30 verdicts yet.
+- Both graders are Claude models, like the agents. A human checked 10 of the 30 (see "Human check"); the other 20 rest on the two Claude graders.
 - The runs went through Claude Code subagents, which add their own system prompt. It is the same for all 30 runs.
 - Reading B is not part of the rubric. It was added after reading the answers and is reported as a second view, not as the result.
