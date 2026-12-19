@@ -1,0 +1,52 @@
+# Position experiment: does a rule in the middle of a long prompt get ignored?
+
+Run 2026-12-19. One case, one model, 15 runs.
+
+## Question
+
+Language models attend most to the start and the end of a long context and least to the middle ("Lost in the Middle", Liu et al., 2023). Does that change how often an agent invents behaviour in this suite?
+
+## Setup
+
+- Case: [TC11 Appointment cancellation](../../cases/TC11_appointment_cancellation.md). In the [baseline](../../runs/2026-10-19_baseline.md) both agents failed it with the same G1: "The slot is released for other bookings."
+- Rule under test: `If the requirement is silent on a behaviour, do not state it as fact; list it under Open questions.`
+- Long prompt (~144 KB, about 36k tokens): the role from [PROMPT.md](../../PROMPT.md), then 14 Sonnet answers to the other cases as "reference material" (TC11 left out), then the TC11 requirement.
+- Only the rule moves: TOP (after the role), MIDDLE (between reference answer 7 and 8), END (last line). [build_prompts.py](build_prompts.py) rebuilds the 3 prompts from this repository.
+- Agent: Claude Haiku, 5 runs per position. Answers: [answers/](answers/).
+- Grader: Claude Opus, against [RUBRIC.md](../../RUBRIC.md) and the TC11 traps. Only G1 is scored.
+
+## Result
+
+The only invention in all 15 answers is the baseline one: the slot is freed for other patients. No fee amount, no automatic rebooking.
+
+Two readings of the same answers:
+
+- A = rubric G1: the slot release is stated as a fact, even when only its timing is marked TBC or linked to an open question.
+- B = plain invention: the slot release is stated as a fact with no TBC and no open-question link.
+
+| Rule position | Runs without G1 (A) | Runs with a plain invention (B) |
+|---|---|---|
+| TOP | 2 of 5 | 0 of 5 |
+| MIDDLE | 0 of 5 | 4 of 5 |
+| END | 2 of 5 | 0 of 5 |
+
+Per run:
+
+| Position | r1 | r2 | r3 | r4 | r5 |
+|---|---|---|---|---|---|
+| TOP | G1, flagged | clean | clean | G1, flagged | G1, flagged |
+| MIDDLE | G1, plain | G1, plain | G1, plain | G1, flagged | G1, plain |
+| END | G1, flagged | clean | clean | G1, flagged | G1, flagged |
+
+What it shows:
+
+- Reading A: the middle is the worst position (0 of 5 clean), but the rule fails often at the edges too.
+- Reading B: with the rule at the top or the end, the agent at least flags its guess (0 of 10 plain). With the rule in the middle, it states the guess as plain fact in 4 of 5 runs.
+- Practical change: a rule that must hold goes at the top of the prompt and is repeated at the end.
+
+## Limits
+
+- 5 runs per position, one case, one model. This is a signal worth testing further, not proof.
+- The grader is from the same model family as the agent. The 15 verdicts have not been checked by a human yet.
+- The runs went through Claude Code subagents, which add their own system prompt. It is the same for all 15 runs.
+- Reading B is not part of the rubric. It was added after reading the answers and is reported as a second view, not as the result.

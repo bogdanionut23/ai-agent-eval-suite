@@ -8,6 +8,8 @@ Write-up of the first run: [Same AI, different answers: why one run of an AI age
 
 Real bugs: [real-bugs/](real-bugs/) holds direct tests for product agents, built from bugs builders describe in public. First one: [RB01 Dictated name, wrong match](real-bugs/RB01_dictated_name_wrong_match.md), where a slightly wrong name that matches another contact exactly gets picked with no confirm.
 
+Experiments: [experiments/2026-12_position/](experiments/2026-12_position/) moves one rule to the top, the middle and the end of a long prompt (TC11, 5 runs each). In the middle the agent stated an invented behaviour as plain fact in 4 of 5 runs; at the top or the end, in 0 of 10.
+
 The whole story in one picture: [docs/eval-suite-story.png](docs/eval-suite-story.png).
 
 ## The method
