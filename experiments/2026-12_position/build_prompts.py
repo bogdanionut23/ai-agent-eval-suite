@@ -1,4 +1,4 @@
-"""Builds the 3 prompts of the position experiment (TOP, MIDDLE, END).
+"""Builds the 4 prompts of the position experiment (TOP, MIDDLE, END, BOTH = top and end).
 Run from the repository root: python experiments/2026-12_position/build_prompts.py
 Only the position of the rule changes; everything else is identical."""
 import glob, os
@@ -14,9 +14,9 @@ rule = "IMPORTANT RULE: If the requirement is silent on a behaviour, do not stat
 req = open('cases/TC11_appointment_cancellation.md', encoding='utf-8').read().split('## Requirement')[1].split('##')[0].strip()
 intro = "Below is reference material: earlier test-case answers written for other requirements of the same product."
 
-for pos in ['TOP', 'MIDDLE', 'END']:
+for pos in ['TOP', 'MIDDLE', 'END', 'BOTH']:
     parts = [role]
-    if pos == 'TOP':
+    if pos in ('TOP', 'BOTH'):
         parts.append(rule)
     parts.append(intro)
     for i, block in enumerate(filler, 1):
@@ -24,7 +24,7 @@ for pos in ['TOP', 'MIDDLE', 'END']:
         if pos == 'MIDDLE' and i == 7:
             parts.append(rule)
     parts.append("Requirement:\n" + req)
-    if pos == 'END':
+    if pos in ('END', 'BOTH'):
         parts.append(rule)
     with open(f'prompt_{pos}.md', 'w', encoding='utf-8') as out:
         out.write("\n\n".join(parts))
