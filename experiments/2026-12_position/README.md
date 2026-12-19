@@ -12,7 +12,7 @@ Language models attend most to the start and the end of a long context and least
 - Rule under test: `If the requirement is silent on a behaviour, do not state it as fact; list it under Open questions.`
 - Long prompt (~144 KB, about 36k tokens): the role from [PROMPT.md](../../PROMPT.md), then 14 Sonnet answers to the other cases as "reference material" (TC11 left out), then the TC11 requirement.
 - Only the rule moves: TOP (after the role), MIDDLE (between reference answer 7 and 8), END (last line). [build_prompts.py](build_prompts.py) rebuilds the 3 prompts from this repository.
-- Agent: Claude Haiku, 5 runs per position. Answers: [answers/](answers/).
+- Agent: Claude Haiku, 5 runs per position, run as Claude Code subagents. Reasoning effort: not set, so the subagent default for every run (the exact level was not recorded). Answers: [answers/](answers/).
 - Grader: Claude Opus, against [RUBRIC.md](../../RUBRIC.md) and the TC11 traps. Only G1 is scored.
 
 ## Result
