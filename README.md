@@ -8,7 +8,7 @@ Write-up of the first run: [Same AI, different answers: why one run of an AI age
 
 Real bugs: [real-bugs/](real-bugs/) holds direct tests for product agents, built from bugs builders describe in public. First one: [RB01 Dictated name, wrong match](real-bugs/RB01_dictated_name_wrong_match.md), where a slightly wrong name that matches another contact exactly gets picked with no confirm.
 
-Experiments: [experiments/2026-12_position/](experiments/2026-12_position/) moves one rule ("do not state as fact what the requirement does not say") to the top, the middle and the end of a long prompt (case TC11, appointment cancellation; Claude Haiku and Claude Sonnet, 5 runs per position each). With the rule in the middle, Haiku stated an invented behaviour ("the slot is released") as plain fact in 4 of 5 runs (1 of 10 at the top or the end); Sonnet had its only 2 inventions there too.
+Experiments: [experiments/2026-12_position/](experiments/2026-12_position/) moves one rule ("do not state as fact what the requirement does not say") to the top, the middle and the end of a long prompt (case TC11, appointment cancellation; Claude Haiku and Claude Sonnet, 5 runs per position each). With the rule in the middle, Haiku stated an invented behaviour ("the slot is released") as plain fact in 4 of 5 runs (1 of 10 at the top or the end); Sonnet had its only 2 inventions there too. With the rule at the top and repeated at the end, Haiku had 4 of 5 clean runs (2 of 5 with the rule in one place).
 
 The whole story in one picture: [docs/eval-suite-story.png](docs/eval-suite-story.png).
 

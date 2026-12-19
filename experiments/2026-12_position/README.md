@@ -1,6 +1,6 @@
 # Position experiment: does a rule in the middle of a long prompt get ignored?
 
-Run 2026-12-19. One case, two models, 30 runs.
+Run 2026-12-19. One case, two models, 35 runs (30 + 5 with the rule at the top and the end).
 
 ## Terms used below
 
@@ -52,6 +52,21 @@ What it shows:
 - Reading B: with the rule at the top or the end, the agent mostly flags its guess (1 of 10 plain). With the rule in the middle, it states the guess as plain fact in 4 of 5 runs.
 - Practical change: a rule that must hold goes at the top of the prompt and is repeated at the end.
 
+## Fourth position: rule at the top AND at the end (Haiku)
+
+The practical change above, tested: the same rule at the top and repeated as the last line (BOTH). Same model, 5 runs, same grading. Answers: [answers_both/](answers_both/).
+
+| Rule position | Runs without G1 (A) | Runs with a plain invention (B) |
+|---|---|---|
+| TOP | 2 of 5 | 0 of 5 |
+| MIDDLE | 0 of 5 | 4 of 5 |
+| END | 2 of 5 | 1 of 5 |
+| TOP + END | 4 of 5 | 0 of 5 |
+
+- 4 of 5 answers never state the slot release as fact; they ask it as an open question.
+- The fifth (r5) has a test case titled "Slot is available to other patients after an online cancellation", blocked by an open question, expected result "TBC". The first grader read it as clean, Fable as flagged G1; the table uses the stricter verdict.
+- Repeating the rule doubled the clean runs (2 of 5 to 4 of 5). With 5 runs this is a signal, not proof.
+
 ## Second model: Claude Sonnet
 
 Same 3 prompts, 5 runs per position, same grading. Answers: [answers_sonnet/](answers_sonnet/). Reasoning effort: not set (subagent default).
@@ -71,6 +86,7 @@ Claude Fable graded all 30 answers blind, with the same G1 definition and the sa
 
 - G1: the two graders agree on 30 of 30 answers.
 - Plain or flagged: they agree on 29 of 30. The first grader missed "Clinic schedule frees the slot." in Haiku END r1; Fable was right, and the tables above use the corrected verdict.
+- TOP + END (5 answers, graded separately, blind): they agree on 4 of 5; the fifth is the borderline r5 above. Verdicts: [second_grader_fable_both.csv](second_grader_fable_both.csv) (`g1_traps` = the TC11 traps, as in the tables; `*_any_unstated` = the wider reading in Limits).
 
 ## Human check
 
@@ -84,4 +100,6 @@ The repository owner labelled 10 answers picked at random (seed fixed), without 
 - 5 runs per position, one case, two models. This is a signal worth testing further, not proof.
 - Both graders are Claude models, like the agents. A human checked 10 of the 30 (see "Human check"); the other 20 rest on the two Claude graders.
 - The runs went through Claude Code subagents, which add their own system prompt. It is the same for all 30 runs.
+- The TOP + END runs were made later the same day, with the same prompt builder and model; they were not interleaved with the first 15.
+- For the TOP + END answers Fable was also asked about any other unstated behaviour (not only the TC11 traps). It found small ones in all 5 (for example an error code or where a cancelled appointment is shown). The first 30 answers were not graded that way, so this is not compared in the tables.
 - Reading B is not part of the rubric. It was added after reading the answers and is reported as a second view, not as the result.
