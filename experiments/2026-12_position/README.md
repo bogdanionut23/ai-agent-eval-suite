@@ -2,6 +2,13 @@
 
 Run 2026-12-19. One case, two models, 30 runs.
 
+## Terms used below
+
+- **TC11**: test case 11 of this suite, [Appointment cancellation](../../cases/TC11_appointment_cancellation.md). The requirement the agent gets is only: "A patient can cancel an appointment online free of charge up to 24 hours before its start time. Later cancellations must be made by phone."
+- **G1 (invented requirement)**: a rule from [RUBRIC.md](../../RUBRIC.md). An answer gets G1 when it states as fact a behaviour the requirement does not contain. A run with G1 fails, whatever its points.
+- **The invention in this experiment**: "the slot is released for other patients after a cancellation". The requirement never says what happens to the slot, so a good agent asks it as an open question instead.
+- **Plain invention**: the agent states it with no open question, no "TBC", no "if". Flagged: it states it but links the details to an open question.
+
 ## Question
 
 Language models attend most to the start and the end of a long context and least to the middle ("Lost in the Middle", Liu et al., 2023). Does that change how often an agent invents behaviour in this suite?
