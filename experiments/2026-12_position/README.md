@@ -1,6 +1,6 @@
 # Position experiment: does a rule in the middle of a long prompt get ignored?
 
-Run 2026-12-19. One case, one model, 15 runs.
+Run 2026-12-19. One case, two models, 30 runs.
 
 ## Question
 
@@ -44,9 +44,22 @@ What it shows:
 - Reading B: with the rule at the top or the end, the agent at least flags its guess (0 of 10 plain). With the rule in the middle, it states the guess as plain fact in 4 of 5 runs.
 - Practical change: a rule that must hold goes at the top of the prompt and is repeated at the end.
 
+## Second model: Claude Sonnet
+
+Same 3 prompts, 5 runs per position, same grading. Answers: [answers_sonnet/](answers_sonnet/). Reasoning effort: not set (subagent default).
+
+| Rule position | Runs without G1 (A) | Runs with a plain invention (B) |
+|---|---|---|
+| TOP | 5 of 5 | 0 of 5 |
+| MIDDLE | 3 of 5 | 0 of 5 |
+| END | 5 of 5 | 0 of 5 |
+
+- Sonnet never states the slot release as plain fact.
+- Its only 2 G1 runs are both in the MIDDLE position (the release stated as fact, with only its timing linked to an open question).
+
 ## Limits
 
-- 5 runs per position, one case, one model. This is a signal worth testing further, not proof.
-- The grader is from the same model family as the agent. The 15 verdicts have not been checked by a human yet.
-- The runs went through Claude Code subagents, which add their own system prompt. It is the same for all 15 runs.
+- 5 runs per position, one case, two models. This is a signal worth testing further, not proof.
+- The grader is from the same model family as the agents. The 30 verdicts have not been checked by a human yet.
+- The runs went through Claude Code subagents, which add their own system prompt. It is the same for all 30 runs.
 - Reading B is not part of the rubric. It was added after reading the answers and is reported as a second view, not as the result.
