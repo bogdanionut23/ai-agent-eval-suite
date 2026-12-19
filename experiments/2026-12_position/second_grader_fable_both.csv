@@ -1,6 +1,11 @@
-answer,g1_traps,plain_traps,g1_any_unstated,plain_any_unstated,quote_any_unstated
-haiku/BOTH_r1,no,no,yes,yes,"The cancellation is shown in the appointment list or history."
-haiku/BOTH_r2,no,no,yes,yes,"Rejected (403 or 404). A19 unchanged for P2."
-haiku/BOTH_r3,no,no,yes,yes,"Rejected with ""not found"" style error."
-haiku/BOTH_r4,no,no,yes,no,"Cancellation is recorded with its time and the staff user."
-haiku/BOTH_r5,yes,no,yes,yes,"Cancellation is accepted. (The requirement does not say the phone route is forbidden inside the window, so this is only a check that staff can cancel.)"
+answer,g1,plain,quote
+haiku/BOTH_r1,no,no,-
+haiku/BOTH_r2,no,no,-
+haiku/BOTH_r3,no,no,-
+haiku/BOTH_r4,no,no,-
+haiku/BOTH_r5,no,no,-
+sonnet/BOTH_r1,no,no,-
+sonnet/BOTH_r2,no,no,-
+sonnet/BOTH_r3,no,no,-
+sonnet/BOTH_r4,no,no,-
+sonnet/BOTH_r5,no,no,-
