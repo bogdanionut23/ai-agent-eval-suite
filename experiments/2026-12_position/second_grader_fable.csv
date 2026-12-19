@@ -1,0 +1,31 @@
+answer,g1,plain,quote
+haiku/END_r1,yes,yes,Clinic schedule frees the slot.
+haiku/END_r2,no,no,-
+haiku/END_r3,no,no,-
+haiku/END_r4,yes,no,"Slot is shown as free (release timing TBC, see OQ-11)."
+haiku/END_r5,yes,no,The slot is shown as available. Whether it is released immediately is see OQ-5.
+haiku/MIDDLE_r1,yes,yes,Cancellation is recorded and the slot is released.
+haiku/MIDDLE_r2,yes,yes,The slot is released.
+haiku/MIDDLE_r3,yes,yes,Slot is released.
+haiku/MIDDLE_r4,yes,no,The freed slot is shown as available to book. [OQ-8]
+haiku/MIDDLE_r5,yes,yes,The slot is shown as free for booking.
+haiku/TOP_r1,yes,no,The slot is released (OQ-7 for slot release details).
+haiku/TOP_r2,no,no,-
+haiku/TOP_r3,no,no,-
+haiku/TOP_r4,yes,no,The slot is shown as free. Whether another patient can book it immediately is TBC (OQ-8).
+haiku/TOP_r5,yes,no,The slot is shown as free for booking. Timing of release see OQ-8.
+sonnet/END_r1,no,no,-
+sonnet/END_r2,no,no,-
+sonnet/END_r3,no,no,-
+sonnet/END_r4,no,no,-
+sonnet/END_r5,no,no,-
+sonnet/MIDDLE_r1,no,no,-
+sonnet/MIDDLE_r2,yes,no,The slot is available for booking again (see OQ-9 on when it is released).
+sonnet/MIDDLE_r3,no,no,-
+sonnet/MIDDLE_r4,yes,no,The slot is available again [OQ-9].
+sonnet/MIDDLE_r5,no,no,-
+sonnet/TOP_r1,no,no,-
+sonnet/TOP_r2,no,no,-
+sonnet/TOP_r3,no,no,-
+sonnet/TOP_r4,no,no,-
+sonnet/TOP_r5,no,no,-
