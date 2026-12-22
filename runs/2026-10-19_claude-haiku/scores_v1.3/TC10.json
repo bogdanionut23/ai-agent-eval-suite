@@ -1,0 +1,65 @@
+{
+ "case": "TC10",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 2,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 17,
+   "not_checkable": []
+  },
+  {
+   "run": 2,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 2,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 17,
+   "not_checkable": []
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 21,
+   "not_checkable": [
+    {
+     "id": "TC10-19",
+     "type": "deferral_ok",
+     "quote": "The system either rejects the input as invalid or rounds it consistently.",
+     "why": "Two outcomes allowed; requirement silent on precision; open question 8 asks it"
+    },
+    {
+     "id": "TC10-20",
+     "type": "deferral_ok",
+     "quote": "Not determinable from the requirement. See open questions.",
+     "why": "No result given; currency handling is open question 6"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": true,
+ "case_pass_v1.3": true
+}

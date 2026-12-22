@@ -1,0 +1,77 @@
+{
+ "case": "TC04",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 2,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 24,
+   "not_checkable": []
+  },
+  {
+   "run": 2,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 2,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 18,
+   "not_checkable": []
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 9,
+   "total_v1.3": 10,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 26,
+   "not_checkable": [
+    {
+     "id": "TC04-10",
+     "type": "deferral_ok",
+     "quote": "Depends on open question Q2. Either the filter is rejected with a message that To is required, or it is applied as",
+     "why": "Only From filled; requirement silent, Q2 asks it"
+    },
+    {
+     "id": "TC04-11",
+     "type": "deferral_ok",
+     "quote": "Depends on open question Q2. The behaviour must match the specification.",
+     "why": "Only To filled; requirement silent, Q2 asks it"
+    },
+    {
+     "id": "TC04-21",
+     "type": "deferral_ok",
+     "quote": "Depends on open question Q6. Either an empty list is shown without error, or the future date is rejected.",
+     "why": "Future dates not in requirement; Q6 asks it"
+    },
+    {
+     "id": "TC04-24",
+     "type": "deferral_ok",
+     "quote": "Depends on open question Q8. Either the filter is kept, or the page opens unfiltered.",
+     "why": "Persistence not in requirement; Q8 asks it"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

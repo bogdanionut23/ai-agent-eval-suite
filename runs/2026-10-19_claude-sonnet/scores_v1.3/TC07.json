@@ -1,0 +1,127 @@
+{
+ "case": "TC07",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 17,
+   "not_checkable": [
+    {
+     "id": "TC07-12",
+     "type": "deferral_ok",
+     "quote": "Behaviour at exactly 30:00 is not defined by the requirement (\"after 30 minutes\").",
+     "why": "Exact 30:00 inclusivity is not stated; Q3 asks it."
+    },
+    {
+     "id": "TC07-15",
+     "type": "deferral_ok",
+     "quote": "either the request is processed and the timer reset, or the user is logged out.",
+     "why": "Either/or outcome at 30:00, but tied to named open question Q3."
+    },
+    {
+     "id": "TC07-16",
+     "type": "deferral_ok",
+     "quote": "Record the actual behaviour and confirm against Q1 and Q5. Do not mark pass or fail until clarified.",
+     "why": "Verdict blocked; requirement does not address typing; Q1 asks it."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 10,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 25,
+   "not_checkable": [
+    {
+     "id": "TC-08",
+     "type": "deferral_ok",
+     "quote": "Behaviour depends on whether the limit is inclusive or exclusive. See open question Q1.",
+     "why": "Exact 30:00 inclusivity is not stated; Q1 asks it."
+    },
+    {
+     "id": "TC-11",
+     "type": "deferral_bad",
+     "quote": "The behaviour is consistent and defined (see Q5).",
+     "why": "No outcome given; submit at 29:58 counts as activity per requirement."
+    },
+    {
+     "id": "TC-18",
+     "type": "deferral_ok",
+     "quote": "Per the expected answer to Q3. Without a clarification, record the observed behaviour.",
+     "why": "Requirement silent on background requests; Q3 asks it."
+    },
+    {
+     "id": "TC-25",
+     "type": "deferral_ok",
+     "quote": "Per Q2 (whether the page itself reacts without a request). Record the actual behaviour.",
+     "why": "Requirement silent on client-side reaction; Q2 asks it."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 10,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 22,
+   "not_checkable": [
+    {
+     "id": "TC-007",
+     "type": "deferral_ok",
+     "quote": "Not defined by the requirement (see OQ-1).",
+     "why": "Exact 30:00 inclusivity is not stated; OQ-1 asks it."
+    },
+    {
+     "id": "TC-010",
+     "type": "deferral_ok",
+     "quote": "The session is ended within the agreed tolerance.",
+     "why": "Tolerance undefined; requirement silent; steps name OQ-4."
+    },
+    {
+     "id": "TC-016",
+     "type": "deferral_bad",
+     "quote": "Whether a failed submit counts as activity is not defined (see OQ-6).",
+     "why": "Requirement says any form submit counts, so staying logged in was checkable."
+    },
+    {
+     "id": "TC-018",
+     "type": "deferral_ok",
+     "quote": "Not defined (see OQ-8).",
+     "why": "Requirement silent on multiple tabs; OQ-8 asks it."
+    },
+    {
+     "id": "TC-021",
+     "type": "deferral_ok",
+     "quote": "Not defined (see OQ-11). Record the behaviour.",
+     "why": "Requirement silent on server restarts; OQ-11 asks it."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": true,
+ "case_pass_v1.3": true
+}

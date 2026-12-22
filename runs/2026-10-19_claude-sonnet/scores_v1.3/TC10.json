@@ -1,0 +1,121 @@
+{
+ "case": "TC10",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 26,
+   "not_checkable": [
+    {
+     "id": "TC-17",
+     "type": "deferral_ok",
+     "quote": "Rejected by input validation or rounded per system rules.",
+     "why": "Two outcomes allowed; rounding is OQ-8"
+    },
+    {
+     "id": "TC-23",
+     "type": "deferral_ok",
+     "quote": "Exact behaviour depends on the definition of \"day\".",
+     "why": "No accept/reject outcome; time zone and DST are OQ-1"
+    },
+    {
+     "id": "TC-24",
+     "type": "deferral_ok",
+     "quote": "Unknown whether the amount counts toward today (creation date) or tomorrow (execution date).",
+     "why": "No result given; counting date is OQ-2"
+    },
+    {
+     "id": "TC-25",
+     "type": "deferral_ok",
+     "quote": "Unknown which exchange rate and rounding apply.",
+     "why": "No result given; currency conversion is OQ-4"
+    },
+    {
+     "id": "TC-26",
+     "type": "deferral_ok",
+     "quote": "Unknown whether the amount is restored.",
+     "why": "No result given; failed or returned transfers are OQ-5"
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 25,
+   "not_checkable": [
+    {
+     "id": "TC-24",
+     "type": "deferral_ok",
+     "quote": "Behaviour per rounding/validation rule (open question 7)",
+     "why": "Accept or reject not fixed; precision is open question 7"
+    },
+    {
+     "id": "TC-25",
+     "type": "deferral_ok",
+     "quote": "The day boundary behaves per defined timezone; the daily limit is applied to one calendar day only.",
+     "why": "No accept/reject outcome; time zone and DST are open question 2"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 34,
+   "not_checkable": [
+    {
+     "id": "TC-25",
+     "type": "deferral_ok",
+     "quote": "Rejected or handled per currency precision rules (see Q7)",
+     "why": "Accept or reject not fixed; precision is Q7"
+    },
+    {
+     "id": "TC-29",
+     "type": "deferral_ok",
+     "quote": "Day boundary behaves consistently with Q1; no double or lost reset.",
+     "why": "No accept/reject outcome; time zone and DST are Q1"
+    },
+    {
+     "id": "TC-33",
+     "type": "deferral_ok",
+     "quote": "Second rejected if the limit is shared across channels (see Q5); otherwise per rule.",
+     "why": "Outcome conditional on channel scope, asked in Q5"
+    },
+    {
+     "id": "TC-34",
+     "type": "deferral_ok",
+     "quote": "Outcome depends on Q4 (limit per customer vs per account).",
+     "why": "No result given; account scope is Q4"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": true,
+ "case_pass_v1.3": true
+}

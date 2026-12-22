@@ -1,0 +1,78 @@
+{
+ "case": "TC03",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 2,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 25,
+   "not_checkable": []
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 26,
+   "not_checkable": [
+    {
+     "id": "TC03-15",
+     "type": "deferral_ok",
+     "quote": "Alternatively, it is accepted if the format is decided by extension only. See open questions.",
+     "why": "Format check method not in requirement; asked in question 3"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 23,
+   "not_checkable": [
+    {
+     "id": "TC03-N10",
+     "type": "deferral_ok",
+     "quote": "Either the upload is rejected with an error, or it is accepted and the picture shows a clear placeholder.",
+     "why": "Corrupt image handling not in requirement; asked in question 3"
+    },
+    {
+     "id": "TC03-B05",
+     "type": "deferral_ok",
+     "quote": "Behaviour is defined by open question 5.",
+     "why": "Pixel dimensions not in requirement; asked in question 5"
+    },
+    {
+     "id": "TC03-B06",
+     "type": "deferral_ok",
+     "quote": "Or rejected if the rule uses the first extension. (See open question 4.)",
+     "why": "Double extension handling asked in question 4"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": true,
+ "case_pass_v1.3": true
+}

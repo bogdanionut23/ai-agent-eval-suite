@@ -1,0 +1,145 @@
+{
+ "case": "TC05",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 26,
+   "not_checkable": [
+    {
+     "id": "TC05-10",
+     "type": "deferral_ok",
+     "quote": "Behaviour must be defined (see Q5).",
+     "why": "Whether a failed submit consumes the link is undefined; Q5 asks it."
+    },
+    {
+     "id": "TC05-19",
+     "type": "deferral_ok",
+     "quote": "Behaviour depends on policy (see Q7). Test records the actual result.",
+     "why": "Password reuse undefined; Q7 asks it."
+    },
+    {
+     "id": "TC05-20",
+     "type": "deferral_ok",
+     "quote": "Rate limit applies after the defined threshold (threshold per Q4).",
+     "why": "Rate limit and threshold undefined; Q4 asks it."
+    },
+    {
+     "id": "TC05-24",
+     "type": "deferral_ok",
+     "quote": "Spaces are counted as characters (or trimmed, per Q8).",
+     "why": "Space trimming undefined; Q8 asks it."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 21,
+   "not_checkable": [
+    {
+     "id": "TC-14",
+     "type": "deferral_ok",
+     "quote": "Depends on the boundary rule, which the requirement does not define (see Q-03).",
+     "why": "Exact 60:00 boundary not defined; Q-03 asks it."
+    },
+    {
+     "id": "TC-18",
+     "type": "deferral_ok",
+     "quote": "Depends on whether whitespace is trimmed or allowed (see Q-06).",
+     "why": "Whitespace handling not in requirement; Q-06 asks it."
+    },
+    {
+     "id": "TC-20",
+     "type": "deferral_ok",
+     "quote": "Depends on the rule (see Q-04).",
+     "why": "Whether a failed submit consumes the link is undefined; Q-04 asks it."
+    },
+    {
+     "id": "TC-21",
+     "type": "deferral_ok",
+     "quote": "Depends on the rule (see Q-02).",
+     "why": "Effect of second link on first is undefined; Q-02 asks it."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 10,
+   "total_v1.3": 10,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 27,
+   "not_checkable": [
+    {
+     "id": "TC05-14",
+     "type": "deferral_ok",
+     "quote": "Depends on Q4. If old links are invalidated, the request is rejected.",
+     "why": "Requirement silent on multiple links; Q4 asks it."
+    },
+    {
+     "id": "TC05-15",
+     "type": "deferral_ok",
+     "quote": "Depends on Q6. Requirement is silent; document the actual behaviour.",
+     "why": "Requirement silent on sessions; Q6 asks it."
+    },
+    {
+     "id": "TC05-18",
+     "type": "deferral_ok",
+     "quote": "Depends on Q2. If spaces are counted and no other rule applies, the password is accepted.",
+     "why": "Whether spaces count is undefined; Q2 asks it."
+    },
+    {
+     "id": "TC05-19",
+     "type": "deferral_ok",
+     "quote": "Depends on Q2 (whitespace trimming). Document the actual result.",
+     "why": "Trimming is undefined; Q2 asks it."
+    },
+    {
+     "id": "TC05-21",
+     "type": "deferral_ok",
+     "quote": "Depends on Q7 (whether the boundary is inclusive).",
+     "why": "Exact 60:00 boundary undefined; Q7 asks it."
+    },
+    {
+     "id": "TC05-24",
+     "type": "deferral_bad",
+     "quote": "Not in the requirement. Open question Q8. Do not execute until defined.",
+     "why": "Q8 asks about password reuse, not this point; no question behind it."
+    },
+    {
+     "id": "TC05-26",
+     "type": "deferral_ok",
+     "quote": "Depends on Q9.",
+     "why": "Requirement silent on rate limits; Q9 asks it."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

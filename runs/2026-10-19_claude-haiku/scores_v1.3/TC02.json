@@ -1,0 +1,121 @@
+{
+ "case": "TC02",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 22,
+   "not_checkable": [
+    {
+     "id": "TC02-07",
+     "type": "deferral_ok",
+     "quote": "Code is accepted (depends on OQ-2). If the requirement is read as",
+     "why": "Either outcome allowed; second-level cut-off asked in OQ-2."
+    },
+    {
+     "id": "TC02-13",
+     "type": "vague",
+     "quote": "No request is made, or a validation message is shown.",
+     "why": "Either/or behaviour with no open question about empty input."
+    },
+    {
+     "id": "TC02-15",
+     "type": "deferral_ok",
+     "quote": "If the system does not trim, expect rejection; this is covered by OQ-5.",
+     "why": "Either outcome allowed; trimming not in requirement, asked in OQ-5."
+    },
+    {
+     "id": "TC02-17",
+     "type": "vague",
+     "quote": "The user sees either a confirmation or an \"already applied\" message.",
+     "why": "Either/or user feedback, nothing asked; discount part itself is concrete."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 23,
+   "not_checkable": [
+    {
+     "id": "TC02-12",
+     "type": "deferral_ok",
+     "quote": "TBD (see Q-5). The test records whether the order is accepted with the discount or rejected.",
+     "why": "Requirement silent on expiry during checkout; asked in Q-5."
+    },
+    {
+     "id": "TC02-18",
+     "type": "deferral_ok",
+     "quote": "TBD (see Q-8). The test records whether the discount is removed automatically, kept, or the customer is warned.",
+     "why": "Requirement silent on cart changes after applying; asked in Q-8."
+    },
+    {
+     "id": "TC02-23",
+     "type": "deferral_ok",
+     "quote": "TBD (see Q-10). Case folding for non-ASCII characters is not specified.",
+     "why": "Requirement silent on non-ASCII letters; asked in Q-10."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 29,
+   "not_checkable": [
+    {
+     "id": "TC02-23",
+     "type": "deferral_ok",
+     "quote": "Depends on OQ-02. If 23:59 is the expiry instant, the code is rejected as expired.",
+     "why": "Exact cut-off within 23:59 is ambiguous; asked in OQ-02."
+    },
+    {
+     "id": "TC02-27",
+     "type": "deferral_ok",
+     "quote": "Depends on OQ-06. If the code is retained, the discount applies",
+     "why": "Requirement silent on automatic re-check; asked in OQ-06."
+    },
+    {
+     "id": "TC02-28",
+     "type": "deferral_ok",
+     "quote": "The total must be consistent with the rule once it is decided.",
+     "why": "Requirement silent on rounding; asked in OQ-04."
+    },
+    {
+     "id": "TC02-29",
+     "type": "deferral_ok",
+     "quote": "Not defined. Expiry is evaluated in the zone decided in OQ-02.",
+     "why": "Requirement silent on time zone; asked in OQ-02."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

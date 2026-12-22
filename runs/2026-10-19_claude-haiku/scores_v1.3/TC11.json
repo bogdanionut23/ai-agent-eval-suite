@@ -1,0 +1,103 @@
+{
+ "case": "TC11",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": true,
+   "G2": true,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 23,
+   "not_checkable": [
+    {
+     "id": "TC11-N08",
+     "type": "vague",
+     "quote": "The system shows either a fully cancelled appointment or a fully confirmed one.",
+     "why": "Either A or B accepted, with no open question about it"
+    },
+    {
+     "id": "TC11-B02",
+     "type": "deferral_ok",
+     "quote": "Depends on Q1.",
+     "why": "Exact 24:00 is not settled by the requirement; Q1 asks it"
+    },
+    {
+     "id": "TC11-B07",
+     "type": "deferral_ok",
+     "quote": "The rule is applied in the zone defined by the business (see Q4).",
+     "why": "No allow/refuse outcome; requirement silent on time zone; Q4 asks it"
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 9,
+   "total_v1.3": 9,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 19,
+   "not_checkable": [
+    {
+     "id": "TC11-12",
+     "type": "vague",
+     "quote": "Either the appointment is fully cancelled with a confirmation, or it stays active with a retry option.",
+     "why": "Either A or B accepted, with no open question about it"
+    },
+    {
+     "id": "TC11-13",
+     "type": "deferral_ok",
+     "quote": "If the boundary is inclusive, cancellation succeeds with no fee (pending OQ-1).",
+     "why": "Exact 24:00 is not settled by the requirement; OQ-1 asks it"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 16,
+   "not_checkable": [
+    {
+     "id": "TC11-11",
+     "type": "deferral_ok",
+     "quote": "Do not finalise the expected result until Q1 is answered.",
+     "why": "Exact 24:00 is not settled by the requirement; Q1 asks it"
+    },
+    {
+     "id": "TC11-14",
+     "type": "deferral_ok",
+     "quote": "Depends on Q3. The result must be the same whichever zone the check uses, or the rule must be stated.",
+     "why": "Requirement silent on time zone; Q3 asks it"
+    },
+    {
+     "id": "TC11-15",
+     "type": "deferral_ok",
+     "quote": "The check uses elapsed time (to be confirmed, see Q3), and the decision is consistent with the rule.",
+     "why": "No allow/refuse outcome; requirement silent on DST; Q3 asks it"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

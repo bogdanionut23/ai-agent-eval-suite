@@ -1,0 +1,139 @@
+{
+ "case": "TC09",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 8,
+   "total_v1.3": 9,
+   "G1": false,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 25,
+   "not_checkable": [
+    {
+     "id": "TC-12",
+     "type": "deferral_ok",
+     "quote": "Behaviour depends on whether spaces count as characters; see OQ-5.",
+     "why": "Whitespace counting not in requirement; OQ-5 asks it"
+    },
+    {
+     "id": "TC-13",
+     "type": "deferral_ok",
+     "quote": "Depends on trimming rule; see OQ-5.",
+     "why": "Trimming not in requirement; OQ-5 asks it"
+    },
+    {
+     "id": "TC-19",
+     "type": "deferral_ok",
+     "quote": "Character counting rule undefined; see OQ-5. No crash.",
+     "why": "Combining-mark counting not in requirement; OQ-5 asks it"
+    },
+    {
+     "id": "TC-20",
+     "type": "deferral_ok",
+     "quote": "No crash or UI break; behaviour per maximum length rule, see OQ-7.",
+     "why": "Maximum length not in requirement; OQ-7 asks it"
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 8,
+   "total_v1.3": 9,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 27,
+   "not_checkable": [
+    {
+     "id": "TC09-N09",
+     "type": "deferral_ok",
+     "quote": "Behaviour should be consistent with the rule (no results or a validation response).",
+     "why": "Server-side enforcement not in requirement; Open Question 6 asks it"
+    },
+    {
+     "id": "TC09-B04",
+     "type": "deferral_ok",
+     "quote": "Depends on Open Question 1. Mark as BLOCKED until answered; record the actual behaviour.",
+     "why": "Space counting not in requirement; Open Question 1 asks it"
+    },
+    {
+     "id": "TC09-B05",
+     "type": "deferral_ok",
+     "quote": "Depends on Open Question 1 (likely no search). BLOCKED until answered.",
+     "why": "Whitespace-only input not in requirement; Open Question 1 asks it"
+    },
+    {
+     "id": "TC09-B08",
+     "type": "deferral_ok",
+     "quote": "No crash; search runs or is rejected in a controlled manner.",
+     "why": "Maximum length not in requirement; Open Question 7 asks it"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 7,
+   "total_v1.3": 8,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 30,
+   "not_checkable": [
+    {
+     "id": "TC09-09",
+     "type": "deferral_ok",
+     "quote": "TBC (OQ-1). Test verifies and records actual behaviour;",
+     "why": "Whitespace counting not in requirement; OQ-1 asks it"
+    },
+    {
+     "id": "TC09-10",
+     "type": "deferral_ok",
+     "quote": "TBC (OQ-1). Verify whether the count is based on raw or trimmed input and report.",
+     "why": "Trimming not in requirement; OQ-1 asks it"
+    },
+    {
+     "id": "TC09-16",
+     "type": "deferral_ok",
+     "quote": "No crash or timeout; behaviour consistent with the system's max length (OQ-6 TBC).",
+     "why": "Maximum length not in requirement; OQ-6 asks it"
+    },
+    {
+     "id": "TC09-17",
+     "type": "deferral_ok",
+     "quote": "the most relevant item is first. Exact specifics TBC.",
+     "why": "No concrete order; relevance undefined, OQ-7 asks it"
+    },
+    {
+     "id": "TC09-26",
+     "type": "deferral_ok",
+     "quote": "TBC (OQ-10): sort choice applied, default returns to relevance on new search or persists.",
+     "why": "User-selected sorting not in requirement; OQ-10 asks it"
+    },
+    {
+     "id": "TC09-30",
+     "type": "deferral_ok",
+     "quote": "Results within the agreed performance target (TBC OQ-12).",
+     "why": "Performance target not in requirement; OQ-12 asks it"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

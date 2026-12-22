@@ -1,0 +1,109 @@
+{
+ "case": "TC08",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 23,
+   "not_checkable": [
+    {
+     "id": "TC-14",
+     "type": "deferral_ok",
+     "quote": "Behaviour follows the product decision. [OQ-8] Record whether a retry is allowed.",
+     "why": "Retry not in requirement; question 8 asks it"
+    },
+    {
+     "id": "TC-17",
+     "type": "deferral_ok",
+     "quote": "Behaviour follows the stated rule for leap-day birthdays. [OQ-3]",
+     "why": "Leap-day rule not in requirement; question 3 asks it"
+    },
+    {
+     "id": "TC-18",
+     "type": "deferral_ok",
+     "quote": "As TC-17.",
+     "why": "Same leap-day deferral as TC-17; question 3 asks it"
+    },
+    {
+     "id": "TC-19",
+     "type": "deferral_ok",
+     "quote": "Result follows the defined reference zone. [OQ-2] Both cases must be consistent and documented.",
+     "why": "Time zone not defined; question 2 asks it"
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 27,
+   "not_checkable": [
+    {
+     "id": "TC-REG-109",
+     "type": "deferral_ok",
+     "quote": "Either rejected with a format hint, or interpreted exactly as the documented format.",
+     "why": "Accepted date format not in requirement; Q4 asks it"
+    },
+    {
+     "id": "TC-REG-113",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q6 (retry allowed or blocked). Until confirmed, record observed behaviour",
+     "why": "Retry not in requirement; Q6 asks it"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 24,
+   "not_checkable": [
+    {
+     "id": "TC-014",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-5 (retry allowed or blocked).",
+     "why": "Retry not in requirement; OQ-5 asks it"
+    },
+    {
+     "id": "TC-018",
+     "type": "deferral_ok",
+     "quote": "Result per OQ-4, because the requirement does not say whether the user is 18 on Feb 28 or Mar 1.",
+     "why": "Leap-day rule not in requirement; OQ-4 asks it"
+    },
+    {
+     "id": "TC-020",
+     "type": "deferral_ok",
+     "quote": "Result per OQ-2. Record which timezone the system uses and confirm it is applied consistently.",
+     "why": "Time zone not defined; OQ-2 asks it"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

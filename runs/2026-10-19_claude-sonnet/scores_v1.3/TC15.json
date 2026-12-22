@@ -1,0 +1,187 @@
+{
+ "case": "TC15",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 32,
+   "not_checkable": [
+    {
+     "id": "TC-QH-011",
+     "type": "vague",
+     "quote": "Validation error or defined behaviour; no partially saved window.",
+     "why": "Either/or main outcome with no open question about missing times."
+    },
+    {
+     "id": "TC-QH-012",
+     "type": "deferral_ok",
+     "quote": "Pending OQ5.",
+     "why": "Start equals end not defined; OQ5 asks it."
+    },
+    {
+     "id": "TC-QH-017",
+     "type": "deferral_ok",
+     "quote": "Pending OQ8. Verify against the documented rule",
+     "why": "Exemptions for urgent alerts not addressed; OQ8 asks it."
+    },
+    {
+     "id": "TC-QH-020",
+     "type": "deferral_ok",
+     "quote": "Pending OQ3 (inclusive or exclusive).",
+     "why": "Start inclusivity not defined; OQ3 asks it."
+    },
+    {
+     "id": "TC-QH-026",
+     "type": "deferral_ok",
+     "quote": "Accepted or rejected per OQ4/OQ5",
+     "why": "Window length limits not defined; OQ4 asks it."
+    },
+    {
+     "id": "TC-QH-027",
+     "type": "deferral_ok",
+     "quote": "Pending OQ5; behaviour must be defined and consistent.",
+     "why": "Whole-day windows not defined; OQ5 asks about them."
+    },
+    {
+     "id": "TC-QH-029",
+     "type": "deferral_ok",
+     "quote": "Pending OQ1; behaviour follows the documented time zone source.",
+     "why": "Time zone basis not defined; OQ1 asks it."
+    },
+    {
+     "id": "TC-QH-030",
+     "type": "deferral_ok",
+     "quote": "Pending OQ6/OQ7 (limits).",
+     "why": "Queue limits and batching not defined; OQ6 and OQ7 ask it."
+    },
+    {
+     "id": "TC-QH-031",
+     "type": "deferral_ok",
+     "quote": "Pending OQ12; the held notification is released or retained per the documented rule.",
+     "why": "Mid-window change not covered; OQ12 asks it."
+    },
+    {
+     "id": "TC-QH-032",
+     "type": "deferral_ok",
+     "quote": "Pending OQ13; if suppression is server-side the result follows server time",
+     "why": "Enforcement location not defined; OQ13 asks it."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 9,
+   "total_v1.3": 9,
+   "G1": false,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 29,
+   "not_checkable": [
+    {
+     "id": "TC-02",
+     "type": "vague",
+     "quote": "Saved and displayed correctly.",
+     "why": "\"Correctly\" only; does not state the values that must be shown."
+    },
+    {
+     "id": "TC-10",
+     "type": "deferral_ok",
+     "quote": "Whether the start is inclusive. Provisional: suppressed.",
+     "why": "Start inclusivity not defined; Q2 asks it."
+    },
+    {
+     "id": "TC-12",
+     "type": "deferral_ok",
+     "quote": "Provisional: delivered immediately (quiet hours have ended).",
+     "why": "End inclusivity not defined; Q2 asks it."
+    },
+    {
+     "id": "TC-14",
+     "type": "deferral_ok",
+     "quote": "Either rejected with a clear message, or treated as 0 hours or 24 hours.",
+     "why": "Start equals end not defined; Q3 asks it."
+    },
+    {
+     "id": "TC-16",
+     "type": "deferral_ok",
+     "quote": "Accepted or rejected per the minimum length",
+     "why": "Minimum length not defined; Q3 asks it."
+    },
+    {
+     "id": "TC-25",
+     "type": "deferral_ok",
+     "quote": "Delivery on reconnect, or expired if past TTL.",
+     "why": "Offline device not covered; Q7 asks it."
+    },
+    {
+     "id": "TC-27",
+     "type": "deferral_ok",
+     "quote": "Held notifications are released per the defined rule.",
+     "why": "Mid-window change not covered; Q8 asks it."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 28,
+   "not_checkable": [
+    {
+     "id": "TC-QH-002",
+     "type": "vague",
+     "quote": "Saved and displayed correctly.",
+     "why": "\"Correctly\" only; does not state the values that must be shown."
+    },
+    {
+     "id": "TC-QH-009",
+     "type": "deferral_ok",
+     "quote": "Treated per [OQ-2] (start inclusive assumed to be suppressed; confirm).",
+     "why": "Start inclusivity not defined; OQ-2 asks it."
+    },
+    {
+     "id": "TC-QH-017",
+     "type": "deferral_ok",
+     "quote": "Window is evaluated per [OQ-5].",
+     "why": "Time zone basis not defined; OQ-5 asks it."
+    },
+    {
+     "id": "TC-QH-018",
+     "type": "deferral_ok",
+     "quote": "Rejected with a validation message, or defined behaviour per [OQ-3]",
+     "why": "Start equals end not defined; OQ-3 asks it."
+    },
+    {
+     "id": "TC-QH-025",
+     "type": "deferral_ok",
+     "quote": "Per [OQ-8]; not silently inconsistent.",
+     "why": "Stale notifications not covered; OQ-8 asks it."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

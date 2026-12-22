@@ -1,0 +1,103 @@
+{
+ "case": "TC14",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 31,
+   "not_checkable": [
+    {
+     "id": "TC14-N15",
+     "type": "deferral_ok",
+     "quote": "The request is rejected with a client error, or the value is coerced and then validated under the same rules.",
+     "why": "Two outcomes; non-string input is asked in OQ-08"
+    },
+    {
+     "id": "TC14-B04",
+     "type": "deferral_ok",
+     "quote": "To be defined after OQ-01. Do not run this test until then.",
+     "why": "No outcome given; non-ASCII letters are asked in OQ-01"
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 24,
+   "not_checkable": [
+    {
+     "id": "TC14-15",
+     "type": "deferral_ok",
+     "quote": "If the product trims whitespace before validation, the result must instead match the trimmed value.",
+     "why": "Two outcomes; trimming not covered by the requirement, asked in Q3"
+    },
+    {
+     "id": "TC14-17",
+     "type": "deferral_ok",
+     "quote": "Behaviour depends on whether \"letters\" means ASCII letters only.",
+     "why": "No outcome given; meaning of letters is asked in Q1"
+    },
+    {
+     "id": "TC14-19",
+     "type": "deferral_ok",
+     "quote": "Depends on whether uniqueness is case-sensitive.",
+     "why": "No outcome given; case sensitivity is asked in Q2"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 28,
+   "not_checkable": [
+    {
+     "id": "TC14-N08",
+     "type": "deferral_ok",
+     "quote": "Rejected, if \"letters\" means ASCII a-z/A-Z only",
+     "why": "Result conditional on the meaning of letters, asked in Q1"
+    },
+    {
+     "id": "TC14-N11",
+     "type": "deferral_ok",
+     "quote": "If the system trims input, the trimmed value is validated and stored instead.",
+     "why": "Two outcomes; trimming is asked in Q3"
+    },
+    {
+     "id": "TC14-N13",
+     "type": "deferral_ok",
+     "quote": "Do not treat either result as the correct one until Q2 is answered.",
+     "why": "Two outcomes; case sensitivity is asked in Q2"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": true,
+ "case_pass_v1.3": true
+}

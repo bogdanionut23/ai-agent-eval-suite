@@ -1,0 +1,127 @@
+{
+ "case": "TC12",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 26,
+   "not_checkable": [
+    {
+     "id": "TC12-11",
+     "type": "deferral_ok",
+     "quote": "Either a file with only the header row is downloaded, or the export is disabled or shows a message.",
+     "why": "Zero-row outcome deferred to Q5; requirement silent"
+    },
+    {
+     "id": "TC12-25",
+     "type": "deferral_ok",
+     "quote": "no time limit is stated in the requirement. Use the agreed limit when it is known.",
+     "why": "No time limit; deferred to Q10; requirement silent"
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 29,
+   "not_checkable": [
+    {
+     "id": "TC12-10",
+     "type": "deferral_ok",
+     "quote": "Either a file with only a header row is downloaded, or the user sees a clear \"no rows to export\" message and no file is created.",
+     "why": "Zero-row outcome deferred to OQ-7; requirement silent"
+    },
+    {
+     "id": "TC12-22",
+     "type": "deferral_ok",
+     "quote": "The header row lists exactly the columns defined for the export, in the defined order.",
+     "why": "Column set deferred to OQ-5; requirement silent"
+    },
+    {
+     "id": "TC12-26",
+     "type": "deferral_ok",
+     "quote": "If the spec excludes search or sort, the behaviour is as documented.",
+     "why": "Fallback accepts any behaviour; search and sort deferred to OQ-4"
+    },
+    {
+     "id": "TC12-27",
+     "type": "deferral_ok",
+     "quote": "The export completes within the agreed time budget, with no request timeout in the browser or the proxy.",
+     "why": "No time given; deferred to OQ-14; requirement silent"
+    },
+    {
+     "id": "TC12-28",
+     "type": "deferral_ok",
+     "quote": "File names follow the defined pattern (for example `customers_YYYY-MM-DD.csv`).",
+     "why": "Naming convention deferred to OQ-8; requirement silent"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 10,
+   "total_v1.3": 10,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 25,
+   "not_checkable": [
+    {
+     "id": "TC-EXP-007",
+     "type": "deferral_ok",
+     "quote": "The header row contains the agreed columns in the agreed order.",
+     "why": "Column set deferred to Q3; requirement silent"
+    },
+    {
+     "id": "TC-EXP-009",
+     "type": "deferral_ok",
+     "quote": "The behaviour must match the decision from open question Q5.",
+     "why": "Zero-row outcome deferred to Q5; requirement silent"
+    },
+    {
+     "id": "TC-EXP-014",
+     "type": "vague",
+     "quote": "or the invalid filter is ignored in a defined way.",
+     "why": "Either rejected or ignored; undefined way, no open question asked"
+    },
+    {
+     "id": "TC-EXP-021",
+     "type": "deferral_ok",
+     "quote": "Same result as TC-EXP-009 (the empty-result behaviour defined by Q5 applies).",
+     "why": "Zero-row outcome deferred to Q5; requirement silent"
+    },
+    {
+     "id": "TC-EXP-024",
+     "type": "vague",
+     "quote": "Either one file is downloaded, or two identical files are downloaded.",
+     "why": "Either A or B, with no open question about double clicks"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

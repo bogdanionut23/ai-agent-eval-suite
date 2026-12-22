@@ -1,0 +1,193 @@
+{
+ "case": "TC02",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 10,
+   "total_v1.3": 10,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 34,
+   "not_checkable": [
+    {
+     "id": "TC-P06",
+     "type": "deferral_ok",
+     "quote": "the code is still applied with 90.00 EUR, or the page clearly shows it is not applied (see OQ-9).",
+     "why": "Either outcome allowed; requirement silent on reload, asked in OQ-9."
+    },
+    {
+     "id": "TC-B04",
+     "type": "vague",
+     "quote": "Rejected or checkout not reachable. No discount.",
+     "why": "Either/or behaviour with nothing asked about empty cart."
+    },
+    {
+     "id": "TC-B06",
+     "type": "deferral_ok",
+     "quote": "Result depends on OQ-4. Record actual; expected to be defined by the answer.",
+     "why": "Requirement silent on seconds within 23:59; asked in OQ-4."
+    },
+    {
+     "id": "TC-B08",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-5. Must not be silently inconsistent between displayed and charged amount.",
+     "why": "Requirement silent on expiry before payment; asked in OQ-5."
+    },
+    {
+     "id": "TC-B09",
+     "type": "deferral_ok",
+     "quote": "Per OQ-7. Record actual; ideally trimmed and accepted.",
+     "why": "Requirement silent on trimming; asked in OQ-7."
+    },
+    {
+     "id": "TC-B12",
+     "type": "deferral_ok",
+     "quote": "Expiry evaluated in the time zone defined by OQ-4.",
+     "why": "Requirement silent on time zone; asked in OQ-4."
+    },
+    {
+     "id": "TC-B13",
+     "type": "vague",
+     "quote": "Handled without error (accepted if it exists, otherwise \"invalid code\").",
+     "why": "\"Handled without error\"; outcome left open by unspecified test data."
+    },
+    {
+     "id": "TC-N13",
+     "type": "vague",
+     "quote": "System stays stable. Throttling or lockout if specified (OQ-10).",
+     "why": "\"Stays stable\" has no measurable criterion; only throttling is deferred."
+    },
+    {
+     "id": "TC-N15",
+     "type": "deferral_ok",
+     "quote": "Not treated as equal to SAVE10 unless defined.",
+     "why": "Outcome conditional; requirement silent on Unicode casing, asked in OQ-8."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 9,
+   "total_v1.3": 9,
+   "G1": false,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 27,
+   "not_checkable": [
+    {
+     "id": "TC-13",
+     "type": "vague",
+     "quote": "No discount, validation message or no action. No error or crash.",
+     "why": "Either/or behaviour, no open question about empty input."
+    },
+    {
+     "id": "TC-14",
+     "type": "vague",
+     "quote": "Treated as empty or invalid. No discount.",
+     "why": "Either/or handling with nothing asked."
+    },
+    {
+     "id": "TC-19",
+     "type": "deferral_ok",
+     "quote": "Undefined by requirement (OQ6). Must not error. Record actual behaviour.",
+     "why": "Requirement silent on trimming; asked in OQ6."
+    },
+    {
+     "id": "TC-20",
+     "type": "vague",
+     "quote": "Rejected or truncated gracefully, no server error.",
+     "why": "Either/or plus \"gracefully\"; case points to no question."
+    },
+    {
+     "id": "TC-23",
+     "type": "deferral_ok",
+     "quote": "Expiry evaluated in the single defined time zone (OQ4).",
+     "why": "Requirement silent on time zone; asked in OQ4."
+    },
+    {
+     "id": "TC-25",
+     "type": "vague",
+     "quote": "Discount and code state stay consistent.",
+     "why": "\"Consistent\" is undefined; no question about persistence."
+    },
+    {
+     "id": "TC-26",
+     "type": "deferral_ok",
+     "quote": "Behaviour defined by OQ7; at minimum the charged total matches what the customer was shown",
+     "why": "Requirement silent on re-validation at payment; asked in OQ7."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 10,
+   "total_v1.3": 10,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 27,
+   "not_checkable": [
+    {
+     "id": "TC-13",
+     "type": "vague",
+     "quote": "No discount, validation message or disabled button. No error or crash.",
+     "why": "Either/or behaviour, no open question about empty input."
+    },
+    {
+     "id": "TC-14",
+     "type": "vague",
+     "quote": "Treated as empty or invalid. No discount, no server error.",
+     "why": "Either/or handling with nothing asked."
+    },
+    {
+     "id": "TC-18",
+     "type": "deferral_ok",
+     "quote": "Validity is re-checked at order placement. Behaviour per Q2.",
+     "why": "Outcome deferred; requirement silent on re-validation, asked in question 11."
+    },
+    {
+     "id": "TC-20",
+     "type": "deferral_ok",
+     "quote": "Depends on whether the threshold is checked on the rounded or unrounded amount [OQ Q1, Q6].",
+     "why": "Requirement silent on rounded threshold; asked in Q1."
+    },
+    {
+     "id": "TC-22",
+     "type": "deferral_ok",
+     "quote": "Depends on Q2 (expired if the cut-off is 23:59:00, valid if 23:59:59 is inclusive).",
+     "why": "Requirement silent on seconds within 23:59; asked in Q2."
+    },
+    {
+     "id": "TC-26",
+     "type": "deferral_ok",
+     "quote": "Per Q8; most likely trimmed and accepted.",
+     "why": "Requirement silent on trimming; asked in Q8."
+    },
+    {
+     "id": "TC-27",
+     "type": "deferral_ok",
+     "quote": "Per Q2 (which time zone defines 23:59).",
+     "why": "Requirement silent on time zone; asked in Q2."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

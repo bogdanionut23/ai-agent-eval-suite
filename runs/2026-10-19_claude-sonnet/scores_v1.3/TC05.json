@@ -1,0 +1,247 @@
+{
+ "case": "TC05",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 43,
+   "not_checkable": [
+    {
+     "id": "TC05-07",
+     "type": "deferral_ok",
+     "quote": "Input is trimmed and the link is sent, or a clear validation error is shown (see Q4).",
+     "why": "Either outcome allowed; trimming undefined, Q4 asks it."
+    },
+    {
+     "id": "TC05-08",
+     "type": "deferral_ok",
+     "quote": "Behaviour matches the defined rule for multiple links (see Q5).",
+     "why": "Multiple links undefined; Q5 asks it."
+    },
+    {
+     "id": "TC05-13",
+     "type": "deferral_ok",
+     "quote": "Outcome depends on inclusive/exclusive definition (see Q1).",
+     "why": "Exact 60:00 boundary undefined; Q1 asks it."
+    },
+    {
+     "id": "TC05-32",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q9 (whitespace handling); expected to be rejected or clearly defined.",
+     "why": "Whitespace handling undefined; Q9 asks it."
+    },
+    {
+     "id": "TC05-36",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q10 (not specified).",
+     "why": "Password reuse undefined; Q10 asks it."
+    },
+    {
+     "id": "TC05-37",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q9; must be consistent between reset and login.",
+     "why": "Whitespace handling undefined; Q9 asks it."
+    },
+    {
+     "id": "TC05-38",
+     "type": "deferral_ok",
+     "quote": "Per Q11; recommended: other sessions invalidated.",
+     "why": "Other sessions undefined; Q11 asks it."
+    },
+    {
+     "id": "TC05-39",
+     "type": "deferral_ok",
+     "quote": "Per Q12 (not required by the requirement).",
+     "why": "Notification email undefined; Q12 asks it."
+    },
+    {
+     "id": "TC05-41",
+     "type": "deferral_ok",
+     "quote": "Per Q13; expect throttling and no email flood.",
+     "why": "Rate limits undefined; Q13 asks it."
+    },
+    {
+     "id": "TC05-42",
+     "type": "vague",
+     "quote": "Graceful behaviour; no crash; no token exposed to the user.",
+     "why": "Does not say what the user sees; no open question on delivery failure."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 35,
+   "not_checkable": [
+    {
+     "id": "TC-06",
+     "type": "deferral_ok",
+     "quote": "Behaviour matches the product decision in OQ-2 (pending OQ-2).",
+     "why": "Email case and trimming undefined; OQ-2 asks it."
+    },
+    {
+     "id": "TC-10",
+     "type": "deferral_ok",
+     "quote": "Result depends on whether the limit is inclusive (pending OQ-4).",
+     "why": "Exact 60:00 boundary undefined; OQ-4 asks it."
+    },
+    {
+     "id": "TC-13",
+     "type": "deferral_ok",
+     "quote": "Expiry is checked at submission time (pending OQ-5). If so, the change is rejected.",
+     "why": "Moment of expiry check undefined; OQ-5 asks it."
+    },
+    {
+     "id": "TC-18",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-6 (pending OQ-6).",
+     "why": "Whether opening counts as use is undefined; OQ-6 asks it."
+    },
+    {
+     "id": "TC-19",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-6 (pending OQ-6).",
+     "why": "Whether a failed attempt counts as use is undefined; OQ-6 asks it."
+    },
+    {
+     "id": "TC-28",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-8 (pending OQ-8).",
+     "why": "Spaces-only passwords undefined; OQ-8 asks it."
+    },
+    {
+     "id": "TC-29",
+     "type": "deferral_ok",
+     "quote": "Accepted if allowed (pending OQ-8, OQ-9).",
+     "why": "Unicode counting and allowed characters undefined; OQ-8 and OQ-9 ask it."
+    },
+    {
+     "id": "TC-30",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-9 (pending OQ-9).",
+     "why": "Emoji counting undefined; OQ-9 asks it."
+    },
+    {
+     "id": "TC-35",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-3 (pending OQ-3).",
+     "why": "Other outstanding links undefined; OQ-3 asks it."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 45,
+   "not_checkable": [
+    {
+     "id": "TC-PR-006",
+     "type": "deferral_ok",
+     "quote": "Behaviour matches the product's email normalisation rule (see Q8).",
+     "why": "Email normalisation undefined; Q8 asks it."
+    },
+    {
+     "id": "TC-PR-007",
+     "type": "deferral_ok",
+     "quote": "Behaviour per open question Q2.",
+     "why": "Disabled or locked accounts not covered; Q2 asks it."
+    },
+    {
+     "id": "TC-PR-008",
+     "type": "deferral_ok",
+     "quote": "Behaviour per open question Q3 (is link A invalidated or do both stay valid?).",
+     "why": "Multiple links undefined; Q3 asks it."
+    },
+    {
+     "id": "TC-PR-009",
+     "type": "deferral_ok",
+     "quote": "Behaviour per open question Q4.",
+     "why": "Rate limits undefined; Q4 asks it."
+    },
+    {
+     "id": "TC-PR-010",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q7 (page accessible or redirect).",
+     "why": "Logged-in use undefined; Q7 asks it."
+    },
+    {
+     "id": "TC-PR-013",
+     "type": "deferral_ok",
+     "quote": "Behaviour per open question Q5 (is the 60-minute boundary inclusive or exclusive?).",
+     "why": "Exact 60:00 boundary undefined; Q5 asks it."
+    },
+    {
+     "id": "TC-PR-016",
+     "type": "deferral_ok",
+     "quote": "Behaviour per open question Q6.",
+     "why": "Moment of expiry check undefined; Q6 asks it."
+    },
+    {
+     "id": "TC-PR-033",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q10 (whether this counts as 10 characters).",
+     "why": "Spaces-only passwords undefined; Q10 asks it."
+    },
+    {
+     "id": "TC-PR-035",
+     "type": "deferral_ok",
+     "quote": "Per Q13 (trimming). Must be consistent between reset and login.",
+     "why": "Password trimming undefined; Q13 asks it."
+    },
+    {
+     "id": "TC-PR-037",
+     "type": "deferral_ok",
+     "quote": "Behaviour per open question Q14.",
+     "why": "Reuse of old password undefined; Q14 asks it."
+    },
+    {
+     "id": "TC-PR-041",
+     "type": "deferral_ok",
+     "quote": "Behaviour per open question Q15.",
+     "why": "Other sessions undefined; Q15 asks it."
+    },
+    {
+     "id": "TC-PR-042",
+     "type": "deferral_ok",
+     "quote": "Behaviour per open question Q16.",
+     "why": "Notification email undefined; Q16 asks it."
+    },
+    {
+     "id": "TC-PR-043",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q3.",
+     "why": "Outstanding links after reset undefined; Q3 asks it."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

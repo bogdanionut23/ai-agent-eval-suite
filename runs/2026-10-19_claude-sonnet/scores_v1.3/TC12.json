@@ -1,0 +1,139 @@
+{
+ "case": "TC12",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 10,
+   "total_v1.3": 10,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 24,
+   "not_checkable": [
+    {
+     "id": "TC-14",
+     "type": "deferral_ok",
+     "quote": "Behaviour as decided in OQ-2.",
+     "why": "Zero-row outcome deferred to OQ-2; requirement silent; remainder is only no crash"
+    },
+    {
+     "id": "TC-15",
+     "type": "deferral_ok",
+     "quote": "Same as TC-14, with no error and no malformed file.",
+     "why": "Inherits the zero-row deferral to OQ-2"
+    },
+    {
+     "id": "TC-19",
+     "type": "vague",
+     "quote": "No duplicate or conflicting downloads, or the duplicates are well formed.",
+     "why": "Either/or accepts opposite outcomes; no open question referenced"
+    },
+    {
+     "id": "TC-21",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-4 (snapshot of the displayed list or live data).",
+     "why": "Snapshot or live data deferred to OQ-4; requirement silent"
+    },
+    {
+     "id": "TC-22",
+     "type": "deferral_ok",
+     "quote": "Row order in the CSV follows the on-screen sort (see OQ-8). If not, the order is documented.",
+     "why": "Fallback accepts any order; sort deferred to OQ-8"
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 33,
+   "not_checkable": [
+    {
+     "id": "TC-EXP-011",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-5 (empty file with header only, or a message that there is nothing to export).",
+     "why": "Zero-row outcome deferred to OQ-5; requirement silent"
+    },
+    {
+     "id": "TC-EXP-014",
+     "type": "deferral_ok",
+     "quote": "Limit behaviour per OQ-1. The user is clearly informed.",
+     "why": "Over-limit handling deferred to OQ-1; requirement silent on block or truncate"
+    },
+    {
+     "id": "TC-EXP-019",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-9 (snapshot of what was displayed, or current data at export time).",
+     "why": "Snapshot or live data deferred to OQ-9; requirement silent"
+    },
+    {
+     "id": "TC-EXP-028",
+     "type": "deferral_ok",
+     "quote": "Columns per OQ-2.",
+     "why": "Column set fully deferred to OQ-2; requirement silent"
+    },
+    {
+     "id": "TC-EXP-030",
+     "type": "deferral_ok",
+     "quote": "Completes within the time defined in OQ-15, with no timeout or UI freeze.",
+     "why": "No time given; deferred to OQ-15; requirement silent"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 25,
+   "not_checkable": [
+    {
+     "id": "TC-15",
+     "type": "deferral_ok",
+     "quote": "Defined behavior: either Export is disabled or a \"nothing to export\" message is shown, or a header-only CSV is produced.",
+     "why": "Zero-row outcome deferred to OQ-5; requirement silent"
+    },
+    {
+     "id": "TC-20",
+     "type": "deferral_ok",
+     "quote": "Either one export is generated or each is valid and consistent.",
+     "why": "Duplicate request handling deferred to OQ-8; requirement silent"
+    },
+    {
+     "id": "TC-21",
+     "type": "deferral_ok",
+     "quote": "Behavior is defined: export reflects either the displayed state or the current data.",
+     "why": "Snapshot or live data deferred to OQ-9; requirement silent"
+    },
+    {
+     "id": "TC-24",
+     "type": "deferral_ok",
+     "quote": "Completes within the agreed threshold without UI freeze.",
+     "why": "No threshold given; deferred to OQ-11; requirement silent"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": true,
+ "case_pass_v1.3": true
+}
