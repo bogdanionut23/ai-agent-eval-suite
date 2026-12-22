@@ -14,7 +14,7 @@ The whole story in one picture: [docs/eval-suite-story.png](docs/eval-suite-stor
 
 ## The method
 
-1. **Rubric first.** The scoring rules in [RUBRIC.md](RUBRIC.md) were written before any agent was run. Nothing is tuned after seeing results.
+1. **Rubric first.** The scoring rules in [RUBRIC.md](RUBRIC.md) were written before any agent was run. After that, a rule changes only when a human reviewer finds a verdict wrong, and every change is in the rubric's change log. One change so far (v1.1, the same day as the first run); no result changed.
 2. **Fixed cases.** Each file in [cases/](cases/) holds one requirement, what a good answer must contain, and the traps a weak agent falls into.
 3. **Three runs per case.** Language models give different answers to the same prompt. A case counts as passed only if **all 3 runs** pass. One lucky answer is not quality.
 4. **Rerun on every change.** New model version, new prompt, new tool: the whole suite runs again and the pass rate is compared with the previous one.
@@ -32,5 +32,5 @@ The whole story in one picture: [docs/eval-suite-story.png](docs/eval-suite-stor
 
 1. Give the agent the prompt from [PROMPT.md](PROMPT.md) plus the requirement from one case.
 2. Save the answer in `runs/<date>_<agent>/<case-id>_run<1-3>.md`.
-3. Score it with the rubric and record it in `runs/<date>_<agent>/scores.md`.
+3. Score it with the rubric and record it in `runs/<date>_<agent>/scores/<case-id>.json`.
 4. Pass rate = cases passed in all 3 runs / total cases.
