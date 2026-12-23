@@ -1,0 +1,127 @@
+{
+ "case": "TC13",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 10,
+   "total_v1.3": 10,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 20,
+   "not_checkable": [
+    {
+     "id": "TC13-10",
+     "type": "deferral_ok",
+     "quote": "Behaviour not defined by the requirement (see Q2). Test is blocked until the foreign rate is known.",
+     "why": "Foreign shipping fee not in requirement; Q2 asks it."
+    },
+    {
+     "id": "TC13-15",
+     "type": "deferral_ok",
+     "quote": "Depends on Q3. If threshold is applied after discount: shipping is 15.00 EUR. If before discount: shipping is 0.00 EUR.",
+     "why": "Requirement silent on discount basis; Q3 asks it."
+    },
+    {
+     "id": "TC13-19",
+     "type": "vague",
+     "quote": "A 0.00 EUR order is either blocked or charged 15.00 EUR shipping.",
+     "why": "Either A or B; no open question covers zero-value orders."
+    },
+    {
+     "id": "TC13-20",
+     "type": "deferral_ok",
+     "quote": "Not defined by the requirement (see Q7).",
+     "why": "Requirement silent on returns; Q7 asks it."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 22,
+   "not_checkable": [
+    {
+     "id": "TC13-N04",
+     "type": "deferral_ok",
+     "quote": "Actual amount is blocked by Open question 1.",
+     "why": "Foreign shipping fee not defined; question 1 asks it."
+    },
+    {
+     "id": "TC13-N07",
+     "type": "deferral_bad",
+     "quote": "After removal, shipping must match the rule for the resulting subtotal. Final state must be consistent.",
+     "why": "Subtotal returns to 110.00 EUR; requirement answers free, but result not stated."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 21,
+   "not_checkable": [
+    {
+     "id": "TC13-11",
+     "type": "deferral_ok",
+     "quote": "**BLOCKED - see Q12.**",
+     "why": "Requirement silent on zero-value orders; Q12 asks it."
+    },
+    {
+     "id": "TC13-15",
+     "type": "deferral_ok",
+     "quote": "**BLOCKED - see Q1.** The requirement does not say whether 15 EUR applies outside the country.",
+     "why": "Foreign shipping fee not defined; Q1 asks it."
+    },
+    {
+     "id": "TC13-17",
+     "type": "deferral_ok",
+     "quote": "The UI shows a pending or \"enter address\" state, or the default-country rule applies. **Confirm with Q1.**",
+     "why": "Requirement silent on missing address; Q1 asks it."
+    },
+    {
+     "id": "TC13-19",
+     "type": "deferral_ok",
+     "quote": "**BLOCKED - see Q2.**",
+     "why": "Requirement silent on discount basis; Q2 asks it."
+    },
+    {
+     "id": "TC13-20",
+     "type": "deferral_ok",
+     "quote": "**BLOCKED - see Q6.**",
+     "why": "Requirement silent on refunds after payment; Q6 asks it."
+    },
+    {
+     "id": "TC13-21",
+     "type": "deferral_ok",
+     "quote": "**BLOCKED - see Q3.**",
+     "why": "Requirement silent on gross or net threshold; Q3 asks it."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

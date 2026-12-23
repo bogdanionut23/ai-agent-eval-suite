@@ -1,0 +1,139 @@
+{
+ "case": "TC13",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 34,
+   "not_checkable": [
+    {
+     "id": "TC13-14",
+     "type": "deferral_ok",
+     "quote": "Result follows the system rounding rule: TBD, see OQ-05.",
+     "why": "Requirement silent on rounding; OQ-05 asks it."
+    },
+    {
+     "id": "TC13-16",
+     "type": "deferral_ok",
+     "quote": "Shipping amount TBD (OQ-01)",
+     "why": "Foreign shipping fee not defined; OQ-01 asks it."
+    },
+    {
+     "id": "TC13-21",
+     "type": "deferral_ok",
+     "quote": "Behaviour TBD (OQ-02)",
+     "why": "Requirement silent on missing address; OQ-02 asks it."
+    },
+    {
+     "id": "TC13-22",
+     "type": "deferral_ok",
+     "quote": "Threshold and fee are evaluated per OQ-06",
+     "why": "Requirement silent on other currencies; OQ-06 asks it."
+    },
+    {
+     "id": "TC13-23",
+     "type": "deferral_ok",
+     "quote": "TBD (OQ-03): shipping is 15.00 EUR if the threshold is checked after discount, free if checked before.",
+     "why": "Requirement silent on discount basis; OQ-03 asks it."
+    },
+    {
+     "id": "TC13-25",
+     "type": "deferral_ok",
+     "quote": "TBD (OQ-04): whether the 100 EUR is measured including or excluding tax.",
+     "why": "Requirement silent on tax basis; OQ-04 asks it."
+    },
+    {
+     "id": "TC13-27",
+     "type": "deferral_ok",
+     "quote": "TBD (OQ-07): no shipping charge expected for non-physical goods; confirm.",
+     "why": "Requirement silent on digital goods; OQ-07 asks it."
+    },
+    {
+     "id": "TC13-28",
+     "type": "deferral_ok",
+     "quote": "TBD (OQ-07): whether digital value counts toward the threshold.",
+     "why": "Requirement silent on digital goods; OQ-07 asks it."
+    },
+    {
+     "id": "TC13-29",
+     "type": "deferral_ok",
+     "quote": "TBD (OQ-08): whether the 15.00 EUR shipping is deducted from the refund.",
+     "why": "Requirement silent on returns; OQ-08 asks it."
+    },
+    {
+     "id": "TC13-30",
+     "type": "deferral_ok",
+     "quote": "TBD (OQ-08): whether shipping is refunded in full",
+     "why": "Requirement silent on cancellations; OQ-08 asks it."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 17,
+   "not_checkable": [
+    {
+     "id": "TC-BND-06",
+     "type": "deferral_ok",
+     "quote": "Behaviour follows the documented rounding rule (see open question Q4).",
+     "why": "Requirement silent on rounding; question 4 asks it."
+    },
+    {
+     "id": "TC-NEG-07",
+     "type": "deferral_ok",
+     "quote": "Shipping is recalculated according to the rule for non-domestic orders (see Q1).",
+     "why": "Foreign shipping rule not defined; question 1 asks it."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 16,
+   "not_checkable": [
+    {
+     "id": "TC13-09",
+     "type": "deferral_ok",
+     "quote": "Record actual behaviour; see open question on rounding.",
+     "why": "Requirement silent on rounding; open question 4 asks it."
+    },
+    {
+     "id": "TC13-14",
+     "type": "deferral_ok",
+     "quote": "Threshold is evaluated against EUR value as defined by the business (see open question)",
+     "why": "Requirement silent on other currencies; open question 11 asks it."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": true,
+ "case_pass_v1.3": true
+}

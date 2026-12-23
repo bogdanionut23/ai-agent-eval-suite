@@ -1,0 +1,193 @@
+{
+ "case": "TC04",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 35,
+   "not_checkable": [
+    {
+     "id": "TC-B11",
+     "type": "deferral_ok",
+     "quote": "Behaviour defined once Q6 is answered.",
+     "why": "Supported date limits not in requirement; Q6 asks it"
+    },
+    {
+     "id": "TC-M01",
+     "type": "deferral_ok",
+     "quote": "Not defined by the requirement (Q2). To be confirmed before execution.",
+     "why": "Only From filled; requirement silent, Q2 asks it"
+    },
+    {
+     "id": "TC-M02",
+     "type": "deferral_ok",
+     "quote": "Not defined (Q2).",
+     "why": "Only To filled; requirement silent, Q2 asks it"
+    },
+    {
+     "id": "TC-M03",
+     "type": "deferral_ok",
+     "quote": "Not defined (Q2), probably all orders shown.",
+     "why": "Both empty; requirement silent, Q2 asks it"
+    },
+    {
+     "id": "TC-M04",
+     "type": "deferral_ok",
+     "quote": "Not defined (Q2, Q5).",
+     "why": "Clearing not in requirement; Q2 and Q5 ask it"
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 37,
+   "not_checkable": [
+    {
+     "id": "TC-21",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-2; no crash or unhandled error.",
+     "why": "Only From filled; requirement silent, OQ-2 asks it"
+    },
+    {
+     "id": "TC-22",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-2; no crash.",
+     "why": "Only To filled; requirement silent, OQ-2 asks it"
+    },
+    {
+     "id": "TC-23",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-2 (likely unfiltered list); no error.",
+     "why": "Both empty; requirement silent, OQ-2 asks it"
+    },
+    {
+     "id": "TC-26",
+     "type": "deferral_ok",
+     "quote": "Validation error or correct parse per locale; never a silent wrong date.",
+     "why": "Either/or outcome; format and locale asked in OQ-5"
+    },
+    {
+     "id": "TC-32",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-6 (dates before From or beyond +30 days disabled, or error on selection).",
+     "why": "Picker behaviour not in requirement; OQ-6 asks it"
+    },
+    {
+     "id": "TC-34",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-7; consistent and not broken.",
+     "why": "Persistence not in requirement; OQ-7 asks it"
+    },
+    {
+     "id": "TC-35",
+     "type": "deferral_ok",
+     "quote": "Order is shown according to the defined time zone rule (OQ-4).",
+     "why": "Time zone not in requirement; OQ-4 asks it"
+    },
+    {
+     "id": "TC-36",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-3; no crash, likely empty result.",
+     "why": "Future dates not in requirement; OQ-3 asks it"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 9,
+   "total_v1.3": 9,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 46,
+   "not_checkable": [
+    {
+     "id": "TC-B11",
+     "type": "deferral_ok",
+     "quote": "Behaviour matches the documented limits",
+     "why": "Date limits not in requirement; Q4 asks it"
+    },
+    {
+     "id": "TC-N04",
+     "type": "deferral_ok",
+     "quote": "The invalid state is handled consistently (see Q9): the error is shown or To is adjusted.",
+     "why": "Auto-adjust or error not specified; Q9 asks it"
+    },
+    {
+     "id": "TC-N08",
+     "type": "deferral_ok",
+     "quote": "Rejected, or interpreted exactly as documented (see Q5).",
+     "why": "Date format not in requirement; Q5 asks it"
+    },
+    {
+     "id": "TC-N09",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q2 (not specified).",
+     "why": "Only From filled; requirement silent, Q2 asks it"
+    },
+    {
+     "id": "TC-N10",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q2. No error page.",
+     "why": "Only To filled; requirement silent, Q2 asks it"
+    },
+    {
+     "id": "TC-N11",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q2 and Q7 (for example the unfiltered list). No error page.",
+     "why": "Both empty; requirement silent, Q2 and Q7 ask it"
+    },
+    {
+     "id": "TC-U01",
+     "type": "deferral_ok",
+     "quote": "Depends on Q3: dates before From and more than 31 days after From are disabled, or are accepted and then flagged.",
+     "why": "Picker behaviour not in requirement; Q3 asks it"
+    },
+    {
+     "id": "TC-U04",
+     "type": "vague",
+     "quote": "The whole flow works and the focus order is logical.",
+     "why": "Generic 'works' and 'logical', no concrete criterion or open question"
+    },
+    {
+     "id": "TC-U07",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q8.",
+     "why": "Persistence not in requirement; Q8 asks it"
+    },
+    {
+     "id": "TC-U10",
+     "type": "deferral_ok",
+     "quote": "Results load within the agreed time (to be set, see Q11).",
+     "why": "Time limit not in requirement; Q11 asks it"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

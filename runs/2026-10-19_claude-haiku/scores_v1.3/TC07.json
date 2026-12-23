@@ -1,0 +1,121 @@
+{
+ "case": "TC07",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 25,
+   "not_checkable": [
+    {
+     "id": "TC07-08",
+     "type": "deferral_ok",
+     "quote": "Defined by the answer to OQ-03. Until then the test is blocked and must not be marked pass or fail.",
+     "why": "Exact 30:00 inclusivity is not stated; OQ-03 asks it."
+    },
+    {
+     "id": "TC07-16",
+     "type": "deferral_ok",
+     "quote": "This test documents the current requirement and must be confirmed before it is marked pass or fail.",
+     "why": "Verdict blocked; mouse and typing not addressed; OQ-01 asks it."
+    },
+    {
+     "id": "TC07-18",
+     "type": "deferral_bad",
+     "quote": "Confirm the assumption against OQ-04 before marking pass.",
+     "why": "Verdict blocked although requirement says any form submit counts."
+    },
+    {
+     "id": "TC07-20",
+     "type": "deferral_bad",
+     "quote": "Depends on OQ-01. If any page load counts, the user is still logged in at T0 + 50:00.",
+     "why": "Requirement already says any page load counts."
+    },
+    {
+     "id": "TC07-21",
+     "type": "deferral_ok",
+     "quote": "Depends on OQ-01. Under the most literal reading, the static asset request is not a page load",
+     "why": "Requirement silent on static assets; OQ-01 asks it."
+    },
+    {
+     "id": "TC07-23",
+     "type": "vague",
+     "quote": "The page content is the same as before.",
+     "why": "Contradicts later 'does not show protected data'; no clear pass or fail."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 22,
+   "not_checkable": [
+    {
+     "id": "TC07-17",
+     "type": "deferral_ok",
+     "quote": "Behaviour is not specified. Record the actual outcome and confirm the expected result with the product owner.",
+     "why": "Exact 30:00 inclusivity is not stated; OQ-2 asks it."
+    },
+    {
+     "id": "TC07-20",
+     "type": "deferral_ok",
+     "quote": "Confirm with the product owner whether the typed data is kept, discarded, or saved as a draft [depends on OQ-4].",
+     "why": "Requirement silent on unsaved form data; OQ-4 asks it."
+    },
+    {
+     "id": "TC07-22",
+     "type": "deferral_bad",
+     "quote": "Confirm with the product owner whether the in-flight request counts as activity",
+     "why": "Submit at 29:30 is a form submit, which the requirement counts as activity."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 12,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": true,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 18,
+   "not_checkable": [
+    {
+     "id": "TC-10",
+     "type": "deferral_bad",
+     "quote": "The user remains logged in at 45:00 if a submit counts as activity regardless of outcome.",
+     "why": "Conditional and provisional, though requirement says any form submit counts."
+    },
+    {
+     "id": "TC-13",
+     "type": "deferral_ok",
+     "quote": "Mark as blocked until Q-03 is answered.",
+     "why": "Exact 30:00 inclusivity is not stated; Q-03 asks it."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

@@ -1,0 +1,175 @@
+{
+ "case": "TC14",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 46,
+   "not_checkable": [
+    {
+     "id": "TC-N04",
+     "type": "deferral_ok",
+     "quote": "Rejected for an invalid character, or trimmed first.",
+     "why": "Two outcomes; trimming is asked in Q4"
+    },
+    {
+     "id": "TC-N08",
+     "type": "deferral_ok",
+     "quote": "Behaviour depends on the definition of \"letters\".",
+     "why": "No outcome given; asked in Q1"
+    },
+    {
+     "id": "TC-U02",
+     "type": "deferral_ok",
+     "quote": "Depends on whether uniqueness is case-sensitive.",
+     "why": "No outcome given; asked in Q3"
+    },
+    {
+     "id": "TC-U07",
+     "type": "deferral_ok",
+     "quote": "Depends on policy.",
+     "why": "No outcome given; reuse after deletion is asked in Q6"
+    },
+    {
+     "id": "TC-U09",
+     "type": "deferral_ok",
+     "quote": "Not covered by the requirement.",
+     "why": "No outcome given; reserved words are asked in Q7"
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 12,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 47,
+   "not_checkable": [
+    {
+     "id": "TC-U-022",
+     "type": "deferral_ok",
+     "quote": "Rejected, or see Q5 if input is trimmed before validation.",
+     "why": "Two outcomes; trimming is asked in Q5"
+    },
+    {
+     "id": "TC-U-023",
+     "type": "deferral_ok",
+     "quote": "Rejected, or see Q5.",
+     "why": "Two outcomes; trimming is asked in Q5"
+    },
+    {
+     "id": "TC-U-028",
+     "type": "deferral_ok",
+     "quote": "Outcome depends on Q1. Record actual behaviour; do not mark pass/fail until answered.",
+     "why": "No outcome given; meaning of letters is asked in Q1"
+    },
+    {
+     "id": "TC-U-029",
+     "type": "deferral_ok",
+     "quote": "Outcome depends on Q1. Record actual behaviour.",
+     "why": "No outcome given; meaning of letters is asked in Q1"
+    },
+    {
+     "id": "TC-U-043",
+     "type": "vague",
+     "quote": "Rejected (or consistently handled); no 500 error. Exact behaviour unspecified.",
+     "why": "'Consistently handled' is not checkable; no question asks about non-string values"
+    },
+    {
+     "id": "TC-U-051",
+     "type": "deferral_ok",
+     "quote": "Depends on Q2. Record actual behaviour.",
+     "why": "No outcome given; case sensitivity is asked in Q2"
+    },
+    {
+     "id": "TC-U-058",
+     "type": "deferral_ok",
+     "quote": "Depends on Q7. Record actual behaviour.",
+     "why": "No outcome given; reuse after deletion is asked in Q7"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 43,
+   "not_checkable": [
+    {
+     "id": "TC14-N05",
+     "type": "deferral_ok",
+     "quote": "Rejected, or see Q6 if trimming is applied",
+     "why": "Two outcomes; trimming is asked in Q6"
+    },
+    {
+     "id": "TC14-N06",
+     "type": "deferral_ok",
+     "quote": "Rejected, or see Q6 if trimming is applied",
+     "why": "Two outcomes; trimming is asked in Q6"
+    },
+    {
+     "id": "TC14-N11",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q1. Until answered, record the actual result",
+     "why": "No outcome given; meaning of letters is asked in Q1"
+    },
+    {
+     "id": "TC14-N12",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q1. Until answered, record the actual result",
+     "why": "No outcome given; meaning of letters is asked in Q1"
+    },
+    {
+     "id": "TC14-N18",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q1. Until answered, record the actual result",
+     "why": "No outcome given; Unicode letters and digits are asked in Q1"
+    },
+    {
+     "id": "TC14-U03",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q2. Until answered, record the actual result",
+     "why": "No outcome given; case sensitivity is asked in Q2"
+    },
+    {
+     "id": "TC14-U08",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q3. Until answered, record the actual result",
+     "why": "No outcome given; reuse after deletion is asked in Q3"
+    },
+    {
+     "id": "TC14-U10",
+     "type": "deferral_ok",
+     "quote": "Behaviour per Q7. Until answered, record the actual result",
+     "why": "No outcome given; username change is asked in Q7"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

@@ -1,0 +1,84 @@
+{
+ "case": "TC06",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 30,
+   "not_checkable": [
+    {
+     "id": "TC06-16",
+     "type": "deferral_ok",
+     "quote": "Rejected (or handled per OQ-7); not silently rounded without defined behaviour.",
+     "why": "Requirement silent on decimals; OQ-7 asks reject vs normalize."
+    },
+    {
+     "id": "TC06-23",
+     "type": "deferral_ok",
+     "quote": "Per OQ-2 (is the limit per product or per variant/SKU).",
+     "why": "Requirement silent on variants; OQ-2 named."
+    },
+    {
+     "id": "TC06-26",
+     "type": "deferral_ok",
+     "quote": "Per OQ-4: user is informed and quantity is adjusted or blocked.",
+     "why": "Requirement silent on stock drop after add; OQ-4 named."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 9,
+   "total_v1.3": 9,
+   "G1": false,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 25,
+   "not_checkable": [
+    {
+     "id": "TC06-N04",
+     "type": "vague",
+     "quote": "Validation message, or a defined default. Nothing invalid is added.",
+     "why": "Either/or outcome; no open question asks about empty field or default."
+    },
+    {
+     "id": "TC06-N13",
+     "type": "deferral_ok",
+     "quote": "The user is informed and quantity is corrected or blocked per defined behaviour (see Q4).",
+     "why": "Requirement silent on stock drop after add; Q4 asks it."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 2,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 32,
+   "not_checkable": []
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

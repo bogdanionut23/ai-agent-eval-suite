@@ -1,0 +1,193 @@
+{
+ "case": "TC03",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 10,
+   "total_v1.3": 10,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 43,
+   "not_checkable": [
+    {
+     "id": "TC-PP-017",
+     "type": "deferral_ok",
+     "quote": "Accepted, or rejected with a clear message if a minimum dimension rule exists (OQ-6).",
+     "why": "No minimum in requirement; asked in OQ-6"
+    },
+    {
+     "id": "TC-PP-027",
+     "type": "deferral_ok",
+     "quote": "Rejected on content validation (see OQ-5), or if accepted, recorded as a defect or an open question.",
+     "why": "Validation method not in requirement; asked in OQ-5"
+    },
+    {
+     "id": "TC-PP-028",
+     "type": "deferral_ok",
+     "quote": "Behaviour recorded. Expected per OQ-5; at a minimum the file must not break the profile page.",
+     "why": "Extension/content mismatch asked in OQ-5"
+    },
+    {
+     "id": "TC-PP-029",
+     "type": "vague",
+     "quote": "Rejected with an error message, or handled safely.",
+     "why": "Either/or with 'handled safely'; OQ-5 does not ask about corrupt files"
+    },
+    {
+     "id": "TC-PP-031",
+     "type": "deferral_ok",
+     "quote": "Behaviour recorded per OQ-5. Must not break the page.",
+     "why": "Validation method not in requirement; asked in OQ-5"
+    },
+    {
+     "id": "TC-PP-039",
+     "type": "vague",
+     "quote": "Accepted (or rejected with a clear message).",
+     "why": "Accept or reject both pass; no question about filenames"
+    },
+    {
+     "id": "TC-PP-043",
+     "type": "deferral_ok",
+     "quote": "Shown correctly. Transparent areas look as specified (OQ-6).",
+     "why": "Display rules not in requirement; OQ-6 asks and names this case"
+    },
+    {
+     "id": "TC-PP-045",
+     "type": "vague",
+     "quote": "Upload and display work in all supported environments.",
+     "why": "'Work' without a concrete result"
+    },
+    {
+     "id": "TC-PP-046",
+     "type": "deferral_ok",
+     "quote": "Visibility follows the profile's access rules (OQ-8).",
+     "why": "Who sees the picture is undefined; asked in OQ-8"
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 10,
+   "total_v1.3": 10,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 31,
+   "not_checkable": [
+    {
+     "id": "TC-09",
+     "type": "deferral_ok",
+     "quote": "Behavior matches the answer to OQ-1.",
+     "why": "Result depends on MB definition, asked in OQ-1"
+    },
+    {
+     "id": "TC-14",
+     "type": "deferral_ok",
+     "quote": "Either it is accepted based on content, or it is rejected with a clear format error.",
+     "why": "Missing extension not covered by requirement; asked in OQ-4"
+    },
+    {
+     "id": "TC-16",
+     "type": "vague",
+     "quote": "Upload is rejected with a clear error, or the system handles it gracefully.",
+     "why": "Either/or with 'gracefully'; no open question on corrupt files"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 10,
+   "total_v1.3": 10,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 40,
+   "not_checkable": [
+    {
+     "id": "TC-PP-004",
+     "type": "deferral_ok",
+     "quote": "Accepted and displayed, if .jpeg counts as JPG. **[Blocked by OQ 3]**",
+     "why": "Conditional on .jpeg question, asked in OQ 3"
+    },
+    {
+     "id": "TC-BD-002",
+     "type": "deferral_ok",
+     "quote": "Accepted and displayed, if \"maximum 5 MB\" is inclusive. **[Blocked by OQ 1]**",
+     "why": "Byte value of limit undefined; asked in OQ 1"
+    },
+    {
+     "id": "TC-BD-005",
+     "type": "deferral_ok",
+     "quote": "Accepted, or rejected with a documented minimum rule. **[OQ 4, 5]**",
+     "why": "No minimum in requirement; asked in OQ 4 and 5"
+    },
+    {
+     "id": "TC-BD-007",
+     "type": "deferral_ok",
+     "quote": "Behaviour per dimension rules. **[Blocked by OQ 4]**",
+     "why": "Pixel dimensions not in requirement; asked in OQ 4"
+    },
+    {
+     "id": "TC-NG-004",
+     "type": "deferral_ok",
+     "quote": "Defined behaviour (accept based on content, or reject). **[Blocked by OQ 3]**",
+     "why": "Extension/content mismatch not in requirement; asked in OQ 3"
+    },
+    {
+     "id": "TC-NG-005",
+     "type": "deferral_ok",
+     "quote": "Behaviour per rules (reject or accept by content). **[OQ 3]**",
+     "why": "Validation method not in requirement; asked in OQ 3"
+    },
+    {
+     "id": "TC-NG-007",
+     "type": "vague",
+     "quote": "Rejected with an error, or handled gracefully; no broken image shown on profile page.",
+     "why": "Either/or with 'gracefully'; no open question on corrupt files"
+    },
+    {
+     "id": "TC-NG-015",
+     "type": "vague",
+     "quote": "Accepted or cleanly rejected; no XSS or path traversal; name handled safely.",
+     "why": "Accept or reject both pass; no question about filenames"
+    },
+    {
+     "id": "TC-DP-002",
+     "type": "deferral_ok",
+     "quote": "Displayed per the defined crop/scale rule; not distorted unexpectedly. **[OQ 4]**",
+     "why": "Crop/scale rule undefined; asked in OQ 4"
+    },
+    {
+     "id": "TC-DP-003",
+     "type": "vague",
+     "quote": "Transparency shown correctly (or background defined).",
+     "why": "'Correctly' or undefined background; no question about transparency"
+    },
+    {
+     "id": "TC-DP-009",
+     "type": "vague",
+     "quote": "Same behaviour in all.",
+     "why": "No concrete result stated"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

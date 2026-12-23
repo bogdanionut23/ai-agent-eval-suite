@@ -1,0 +1,145 @@
+{
+ "case": "TC15",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 25,
+   "not_checkable": [
+    {
+     "id": "TC15-08",
+     "type": "deferral_ok",
+     "quote": "Depends on OQ-4. Record whether device B receives the notification.",
+     "why": "Per-account or per-device scope not defined; OQ-4 asks it."
+    },
+    {
+     "id": "TC15-13",
+     "type": "deferral_ok",
+     "quote": "Depends on OQ-3 and OQ-6. Record whether the stale notification is dropped or sent.",
+     "why": "Stale notifications not covered; OQ-6 asks it."
+    },
+    {
+     "id": "TC15-19",
+     "type": "deferral_ok",
+     "quote": "Depends on OQ-8. If accepted, the notification is held.",
+     "why": "Maximum window not defined; OQ-8 asks it."
+    },
+    {
+     "id": "TC15-20",
+     "type": "deferral_ok",
+     "quote": "Either the save is rejected with a message, or the window is interpreted as defined there.",
+     "why": "Start equals end not defined; OQ-8 asks it."
+    },
+    {
+     "id": "TC15-21",
+     "type": "deferral_ok",
+     "quote": "If supported: 13:30 is held, 14:30 is delivered at once. If not supported: save is rejected.",
+     "why": "Allowed window ranges not stated; OQ-8 asks about same-day windows."
+    },
+    {
+     "id": "TC15-23",
+     "type": "deferral_ok",
+     "quote": "Depends on OQ-3. Record whether the held notification is delivered on reconnect or dropped.",
+     "why": "Offline device not covered; OQ-3 asks it."
+    },
+    {
+     "id": "TC15-24",
+     "type": "deferral_ok",
+     "quote": "Depends on OQ-1. The result must be recorded for the chosen time zone model.",
+     "why": "Time zone basis not defined; OQ-1 asks it."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": true,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 27,
+   "not_checkable": [
+    {
+     "id": "TC15-N05",
+     "type": "deferral_ok",
+     "quote": "(Expected behaviour on release is an open question. See Q6.)",
+     "why": "Release after shortening the window not covered; Q6 asks it."
+    },
+    {
+     "id": "TC15-N06",
+     "type": "deferral_ok",
+     "quote": "Expected behaviour is not specified. See Q6.",
+     "why": "Disabling mid-window not covered; Q6 asks it."
+    },
+    {
+     "id": "TC15-B05",
+     "type": "deferral_ok",
+     "quote": "Behaviour is not specified. Test records the actual behaviour and checks it against the answer to Q4.",
+     "why": "Start equals end not defined; Q4 asks it."
+    },
+    {
+     "id": "TC15-B06",
+     "type": "vague",
+     "quote": "Behaviour for the 00:00 to 23:59 window is applied as described in the requirement.",
+     "why": "No outcome stated for triggered pushes; Q4 does not cover the second window."
+    },
+    {
+     "id": "TC15-B09",
+     "type": "deferral_ok",
+     "quote": "Behaviour not specified. See Q2.",
+     "why": "Time zone change not covered; Q2 asks it."
+    },
+    {
+     "id": "TC15-B11",
+     "type": "deferral_ok",
+     "quote": "Behaviour not specified. See Q7.",
+     "why": "Retention limit not covered; Q7 asks it."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 32,
+   "not_checkable": [
+    {
+     "id": "QH-N10",
+     "type": "deferral_ok",
+     "quote": "Behaviour follows the expiry rule (OQ-8). Test passes once the rule is defined and applied.",
+     "why": "Stale notifications not covered; OQ-8 asks it."
+    },
+    {
+     "id": "QH-B05",
+     "type": "deferral_ok",
+     "quote": "Behaviour must match the rule defined in OQ-5. Test blocked until OQ-5 is answered.",
+     "why": "Start equals end not defined; OQ-5 asks it."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

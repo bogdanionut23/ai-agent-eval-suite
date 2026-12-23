@@ -1,0 +1,115 @@
+{
+ "case": "TC01",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 24,
+   "not_checkable": [
+    {
+     "id": "TC-LOCK-010",
+     "type": "deferral_ok",
+     "quote": "TBC, see OQ-3. If attempts during lock do not extend it, login at T + 15 succeeds.",
+     "why": "Requirement silent on attempts during lock; OQ-3 named and listed."
+    },
+    {
+     "id": "TC-LOCK-019",
+     "type": "deferral_ok",
+     "quote": "TBC, see OQ-2 (is the boundary inclusive?).",
+     "why": "Requirement silent on inclusive boundary; OQ-2 named and listed."
+    },
+    {
+     "id": "TC-LOCK-023",
+     "type": "deferral_ok",
+     "quote": "TBC, see OQ-1 (is there a time window for \"consecutive\"?).",
+     "why": "Requirement gives no time window; OQ-1 named and listed."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 12,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 27,
+   "not_checkable": [
+    {
+     "id": "TC-LOCK-014",
+     "type": "deferral_ok",
+     "quote": "Behaviour is **undefined by the requirement** (\"after 15 minutes\" could mean >= or >). **[Blocked by OQ-6]**",
+     "why": "Requirement silent on inclusive boundary; OQ-6 named and listed."
+    },
+    {
+     "id": "TC-LOCK-024",
+     "type": "deferral_ok",
+     "quote": "Behaviour per OQ-9 (whether these count as failed attempts). **[Blocked by OQ-9]**",
+     "why": "Requirement silent on empty or malformed input; OQ-9 named and listed."
+    },
+    {
+     "id": "TC-LOCK-025",
+     "type": "deferral_ok",
+     "quote": "Failures are attributed to the same account if the system treats usernames as equivalent, so the lock triggers. **[Blocked by OQ-10]**",
+     "why": "Result conditional on username normalisation; requirement silent; OQ-10 listed."
+    },
+    {
+     "id": "TC-LOCK-031",
+     "type": "vague",
+     "quote": "The final state is consistent (either locked with counter 5 or unlocked with counter 0, per order of processing); no corrupted state.",
+     "why": "Either A or B, document outcome; no open question asks about concurrency."
+    },
+    {
+     "id": "TC-LOCK-036",
+     "type": "deferral_ok",
+     "quote": "Counter = 1 if reset on unlock; otherwise a single failure could re-lock. **[Blocked by OQ-4]**",
+     "why": "Requirement silent on counter after auto-unlock; OQ-4 named and listed."
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 25,
+   "not_checkable": [
+    {
+     "id": "TC-021",
+     "type": "deferral_ok",
+     "quote": "Behavior depends on Q4 (inclusive or exclusive).",
+     "why": "Requirement silent on inclusive boundary; Q4 named and listed."
+    },
+    {
+     "id": "TC-023",
+     "type": "deferral_ok",
+     "quote": "Per Q2: either counter = 1 (reset on unlock) and account not locked, or counter = 6 and account immediately re-locked.",
+     "why": "Requirement silent on counter after auto-unlock; Q2 named and listed."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": true,
+ "case_pass_v1.3": true
+}

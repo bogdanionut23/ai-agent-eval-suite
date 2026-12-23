@@ -1,0 +1,78 @@
+{
+ "case": "TC09",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 2,
+   "C4_v1.3": 2,
+   "total_v1": 9,
+   "total_v1.3": 10,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 18,
+   "not_checkable": []
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 9,
+   "total_v1.3": 10,
+   "G1": false,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": true,
+   "test_cases": 19,
+   "not_checkable": [
+    {
+     "id": "TC09-03",
+     "type": "deferral_ok",
+     "quote": "Results are listed from most to least relevant, consistent with the relevance rule confirmed by the product owner.",
+     "why": "No concrete order; relevance undefined, open question 7 asks it"
+    },
+    {
+     "id": "TC09-12",
+     "type": "deferral_ok",
+     "quote": "Behaviour is as defined by the open question on symbol-only queries.",
+     "why": "Symbol-only queries not in requirement; open question 11 asks it"
+    },
+    {
+     "id": "TC09-17",
+     "type": "deferral_ok",
+     "quote": "Depends on whether the input is trimmed before counting.",
+     "why": "Trimming not in requirement; open question 1 asks it"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 9,
+   "total_v1.3": 10,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 22,
+   "not_checkable": [
+    {
+     "id": "TC09-10",
+     "type": "deferral_ok",
+     "quote": "Behaviour depends on the trimming rule (see open question OQ-02).",
+     "why": "Whitespace counting not in requirement; OQ-02 asks it"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

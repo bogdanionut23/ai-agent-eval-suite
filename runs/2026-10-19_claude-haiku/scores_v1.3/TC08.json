@@ -1,0 +1,108 @@
+{
+ "case": "TC08",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 2,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 19,
+   "not_checkable": []
+  },
+  {
+   "run": 2,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 11,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 19,
+   "not_checkable": [
+    {
+     "id": "TC08-13",
+     "type": "deferral_ok",
+     "quote": "TBD per OQ-4. The requirement does not say whether a retry is allowed.",
+     "why": "Retry after rejection not in requirement; OQ-4 asks it"
+    },
+    {
+     "id": "TC08-14",
+     "type": "deferral_ok",
+     "quote": "TBD per OQ-2. The result must be the same at both times if the rule uses calendar dates only.",
+     "why": "Time zone not defined; OQ-2 asks it"
+    },
+    {
+     "id": "TC08-15",
+     "type": "deferral_bad",
+     "quote": "TBD per OQ-5. The user is already 18 on 2026-10-19 under any reasonable reading, so acceptance is expected",
+     "why": "User is 18 under either leap-day rule; requirement gives the answer"
+    },
+    {
+     "id": "TC08-16",
+     "type": "deferral_ok",
+     "quote": "TBD per OQ-5. Expected outcome depends on whether the 18th birthday is counted as 28 Feb or 1 Mar.",
+     "why": "Leap-day rule not in requirement; OQ-5 asks it"
+    },
+    {
+     "id": "TC08-17",
+     "type": "deferral_ok",
+     "quote": "TBD per OQ-8. The age requirement is met, but a maximum age or a plausibility check may exist.",
+     "why": "Maximum age not in requirement; OQ-8 asks it"
+    },
+    {
+     "id": "TC08-18",
+     "type": "deferral_ok",
+     "quote": "TBD per OQ-9. The system must either reject the input or interpret it in one documented way.",
+     "why": "Two-digit years not in requirement; OQ-9 asks it"
+    },
+    {
+     "id": "TC08-19",
+     "type": "deferral_ok",
+     "quote": "TBD per OQ-3. Reading as 5 March 2008 gives age 18 on 2026-10-19 (accepted).",
+     "why": "Day/month order not in requirement; OQ-3 asks it"
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 9,
+   "total_v1.3": 10,
+   "G1": false,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": true,
+   "test_cases": 19,
+   "not_checkable": [
+    {
+     "id": "TC08-06",
+     "type": "deferral_ok",
+     "quote": "Depends on OQ-5. Under the \"1 March\" convention, the first attempt is rejected and the second is accepted.",
+     "why": "Leap-day rule not in requirement; OQ-5 asks it"
+    },
+    {
+     "id": "TC08-09",
+     "type": "deferral_ok",
+     "quote": "Depends on OQ-1 (which timezone counts as \"today\"). Record the agreed behaviour.",
+     "why": "Time zone not defined; OQ-1 asks it"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": true
+}

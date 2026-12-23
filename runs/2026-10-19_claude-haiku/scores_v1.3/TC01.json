@@ -1,0 +1,72 @@
+{
+ "case": "TC01",
+ "agent": "claude-haiku",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 20,
+   "not_checkable": [
+    {
+     "id": "TC-18",
+     "type": "deferral_ok",
+     "quote": "Behaviour at exactly 15 min 00 s (locked or unlocked) is OQ-2.",
+     "why": "Requirement silent on inclusive boundary; OQ-2 named and listed."
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 2,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": false,
+   "G2": false,
+   "pass_v1": true,
+   "pass_v1.3": true,
+   "test_cases": 22,
+   "not_checkable": []
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 11,
+   "total_v1.3": 12,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 20,
+   "not_checkable": [
+    {
+     "id": "TC01-013",
+     "type": "deferral_ok",
+     "quote": "Per Q4. Expected under the proposed rule: each attempt is a failure and the account is locked after the 5th.",
+     "why": "Requirement silent on empty passwords; whole result hangs on listed Q4."
+    },
+    {
+     "id": "TC01-018",
+     "type": "deferral_ok",
+     "quote": "Per Q1. Expected under the proposed rule: the account is locked.",
+     "why": "Requirement gives no time window; whole result hangs on listed Q1."
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}

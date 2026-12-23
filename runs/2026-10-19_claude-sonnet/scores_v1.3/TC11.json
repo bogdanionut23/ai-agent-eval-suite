@@ -1,0 +1,78 @@
+{
+ "case": "TC11",
+ "agent": "claude-sonnet",
+ "rubric": "v1.3",
+ "regraded": "C4 only, 2026-12-22",
+ "runs": [
+  {
+   "run": 1,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 1,
+   "total_v1": 11,
+   "total_v1.3": 10,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 27,
+   "not_checkable": [
+    {
+     "id": "TC-06",
+     "type": "deferral_ok",
+     "quote": "Mark as BLOCKED until OQ-1 is answered.",
+     "why": "Exact 24:00 blocked on OQ-1; requirement does not settle it"
+    },
+    {
+     "id": "TC-25",
+     "type": "vague",
+     "quote": "The flow is usable and the confirmation and error messages are announced/readable.",
+     "why": "\"Usable\" has no pass criterion and no open question behind it"
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "C4_v1": 2,
+   "C4_v1.1_same_grader": 2,
+   "C4_v1.3": 2,
+   "total_v1": 12,
+   "total_v1.3": 12,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 32,
+   "not_checkable": []
+  },
+  {
+   "run": 3,
+   "C4_v1": 1,
+   "C4_v1.1_same_grader": 1,
+   "C4_v1.3": 2,
+   "total_v1": 10,
+   "total_v1.3": 11,
+   "G1": true,
+   "G2": false,
+   "pass_v1": false,
+   "pass_v1.3": false,
+   "test_cases": 23,
+   "not_checkable": [
+    {
+     "id": "TC-14",
+     "type": "deferral_ok",
+     "quote": "Per clarification of OQ-1 (\"up to 24 hours\" suggests allowed).",
+     "why": "Exact 24:00 is not settled by the requirement; OQ-1 asks it"
+    },
+    {
+     "id": "TC-17",
+     "type": "deferral_ok",
+     "quote": "Cutoff calculated in the time zone defined by OQ-3; result matches that rule regardless of device time zone.",
+     "why": "Requirement silent on time zone; OQ-3 asks it"
+    }
+   ]
+  }
+ ],
+ "case_pass_v1": false,
+ "case_pass_v1.3": false
+}
